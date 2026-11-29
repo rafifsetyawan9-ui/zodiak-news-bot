@@ -5,7 +5,8 @@
   "2026-11-25": 8,
   "2026-11-26": 1,
   "2026-11-27": 3,
-  "2026-11-28": 3
+  "2026-11-28": 3,
+  "2026-11-29": 1
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -48,6 +49,7 @@
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRzA1OHRPU2pmSXIwcDdWYlBUUnkzOGM0QzlIY0NWTFVoT00zUlc4WWtWeHNScHlIbE1hcmsyalVwSE1xcWpUWlFqTzlKejlWSHJPeXRoc1hDcG9BLUFxWm82b3RGaE50Wkk4blNfVW1ndDhFX0FPaVhRYTU3S0w4LU1iNDVZZmxzOGFXSEhiYXFHT2duU2VyQjF3OFlvdnNoRWNvTXFjZlU4X0cyaUl3NU9oZWJPcVlv?oc=5": "2026-11-27T20:33:57.746021+00:00",
   "https://www.fxempire.com/forecasts/article/gold-price-forecast-lower-yields-fuel-rebound-despite-fed-hike-bets-1647449": "2026-11-26T11:28:47.210776+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rallies-amid-rising-demand-for-risk-assets-1647870": "2026-11-27T20:33:57.746021+00:00",
+  "https://www.fxempire.com/forecasts/article/rba-interest-rate-forecast-inflation-rises-as-australian-growth-slows-1648000": "2026-11-29T07:56:50.116113+00:00",
   "https://www.fxempire.com/forecasts/article/silver-imports-surge-in-india-as-buyers-return-october-data-shows-1647883": "2026-11-27T20:33:57.746021+00:00",
   "https://www.investing.com/news/forex-news/sterling-today-pound-edges-higher-as-risk-rebound-offsets-fed-repricing-5053272": "2026-11-27T11:56:06.065938+00:00"
  },
@@ -163,6 +165,20 @@
     "xauusd"
    ],
    "ts": "2026-11-27T20:33:57.746021+00:00"
+  },
+  {
+   "tok": [
+    "australian",
+    "forecast",
+    "growth",
+    "inflation",
+    "interest",
+    "rate",
+    "rba",
+    "rises",
+    "slows"
+   ],
+   "ts": "2026-11-29T07:56:50.116113+00:00"
   }
  ]
 }
