@@ -1,6 +1,5 @@
 {
  "daily": {
-  "2026-11-23": 3,
   "2026-11-24": 3,
   "2026-11-25": 8,
   "2026-11-26": 1,
@@ -43,8 +42,6 @@
  "links": {
   "https://investinglive.com/commodities/crude-oil-extends-the-rebound-as-growth-concerns-ease-and-us-iran-tensions-provide-support/": "2026-11-27T11:56:06.065938+00:00",
   "https://investinglive.com/commodities/gold-s-downside-looks-limited-because-the-dollar-has-already-done-most-of-its-work-cba-says/": "2026-11-27T03:00:09.293841+00:00",
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqalFQMEJZcTRGQUUtck45dzl5MEtzYmFhZURNVVU1NnFwcXZuNG9MQnhoenNBc28yV2RHU18wM3BuT3RpRnJPQ0FKbkNzMmlLbWxUUmduQjdPUFpGSkt3?oc=5": "2026-11-26T20:25:40.226263+00:00",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa1RwNHA5bkQ4LVZGYjM5TDc1T2FhZW95S3AzT05sMUpXNXluT3Z6a29Kdk00ckMzV0J2alp0NXpzVklsZFZMOTBGY25XTUtqMElJQWlVcnNHd3JFeDdpSzVVeHdXbXFOLVlCZ0dsd2JHdjU3WlF2VmgzQmhlb2hBNkRmN2RRU3B3eE1qYjJTRGx1Y2JpUUw1aEhnYndoV2ZSTnFaNG53WEM1VFU?oc=5": "2026-11-26T20:25:40.226263+00:00",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRzA1OHRPU2pmSXIwcDdWYlBUUnkzOGM0QzlIY0NWTFVoT00zUlc4WWtWeHNScHlIbE1hcmsyalVwSE1xcWpUWlFqTzlKejlWSHJPeXRoc1hDcG9BLUFxWm82b3RGaE50Wkk4blNfVW1ndDhFX0FPaVhRYTU3S0w4LU1iNDVZZmxzOGFXSEhiYXFHT2duU2VyQjF3OFlvdnNoRWNvTXFjZlU4X0cyaUl3NU9oZWJPcVlv?oc=5": "2026-11-27T20:33:57.746021+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rallies-amid-rising-demand-for-risk-assets-1647870": "2026-11-27T20:33:57.746021+00:00",
   "https://www.fxempire.com/forecasts/article/rba-interest-rate-forecast-inflation-rises-as-australian-growth-slows-1648000": "2026-11-29T07:56:50.116113+00:00",
@@ -54,21 +51,6 @@
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "await",
-    "canadian",
-    "data",
-    "dollar",
-    "edges",
-    "gdp",
-    "investors",
-    "key",
-    "kitco",
-    "lower"
-   ],
-   "ts": "2026-11-26T20:25:40.226263+00:00"
-  },
   {
    "tok": [
     "already",
