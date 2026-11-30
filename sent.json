@@ -6,7 +6,7 @@
   "2026-11-27": 3,
   "2026-11-28": 3,
   "2026-11-29": 2,
-  "2026-11-30": 1
+  "2026-11-30": 3
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -16,6 +16,7 @@
   "https://investinglive.com/cryptocurrency/the-macro-backdrop-remains-negative-for-ethereum-as-trump-s-iran-remarks-fuel-renewed-risk-aversion/": 1,
   "https://investinglive.com/news/investinglive-americas-fx-news-wrap-5-nov-nasdaq-100-plunges-6-36-as-ai-selloff-spreads/": 1,
   "https://investinglive.com/news/investinglive-asia-pacific-market-news-gold-rocketed-higher-still/": 1,
+  "https://investinglive.com/news/investinglive-european-session-wrap-dollar-stands-firm-as-markets-eye-the-november-close/": 1,
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRXFKdjcxbE5HRk95QzZvRUVhZmVRaWhCMVV2bG5GNWhWMzZWNFZROENmTnhlOG1IdXNKSE1GNVdPSllLZDFzY1lkblVFTUpsNlVGYVpBb09JQ3BPcDZVY09vempTaW84Zms0b1RpdG9yOXhMeGs2M1pqMV9pV1FhaVU2NEdSUmlWUThYaXkxZW1oNjQ5c0lqdDVVNUNGY19WcGtpOXdXcDR1Zi1EUU5z?oc=5": 1,
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVnYzbEY2RTdZUk5ibWVMbVhVelg1RjBGWjNxZ0FHVkZ6VGlrd09QZnlYQ094ZExuc2piNFhMXzZ2OWt6VTRHOWNHUHFUd0RxU3gwa2FwYjdHZGluNzNtQ0VoNXdrNVUtYmN3QklMd0Q2RUxzdzh1dzdoT3VaaE8zSjgyZUctVUVhNng2RXNoNjRJeUhOS1duakEwOFVSaHhZUmdGTFFmYVJYN1h0VFFGMTlSVHhxVzQ?oc=5": 1,
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWUpDRWNWQmNETVJrQXMxTlE5YWtIN1BsM01mQXcwRmdaMFBLckxRblViNHJHeEVtVkcxU0JuU1k0TEg0dTV5X25fbXBGZ2ptcXJsVEJFN2ZSbHIwVnh5ZG1zZXFhWnp0RHZZa29majhzYzc1ZzhaVmVueGJhTnFiSDA5Q3pPUHdGcFVTcmpfUDEzYzRRaW5DUG9oUWRQVjdGMEtMVnFkejYtVjdHODRxTm8zUExBUFk?oc=5": 1,
@@ -41,34 +42,17 @@
   "https://www.investing.com/news/forex-news/sterling-today-pound-slips-ahead-of-boe-decision-as-dollar-slide-pauses-5003115": 1
  },
  "links": {
-  "https://investinglive.com/commodities/crude-oil-extends-the-rebound-as-growth-concerns-ease-and-us-iran-tensions-provide-support/": "2026-11-27T11:56:06.065938+00:00",
+  "https://investinglive.com/news/germany-november-preliminary-cpi-2-6-vs-2-7-y-y-expected/": "2026-11-30T14:44:22.460908+00:00",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRzA1OHRPU2pmSXIwcDdWYlBUUnkzOGM0QzlIY0NWTFVoT00zUlc4WWtWeHNScHlIbE1hcmsyalVwSE1xcWpUWlFqTzlKejlWSHJPeXRoc1hDcG9BLUFxWm82b3RGaE50Wkk4blNfVW1ndDhFX0FPaVhRYTU3S0w4LU1iNDVZZmxzOGFXSEhiYXFHT2duU2VyQjF3OFlvdnNoRWNvTXFjZlU4X0cyaUl3NU9oZWJPcVlv?oc=5": "2026-11-27T20:33:57.746021+00:00",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3RQb25JbzdzRVNxRm1ueWVVRW9PcEFQcFFCZUNVbXNoclhCNEMxY3VHUUpIWTFtTXZob3RwMVVtZHp0WGZBUXRnWFZyS1RBTm5UbVhjWFdzTlppWUVUVXRTVy1aclA2b1hvaGplTzFzY0pod0dwZWNTS05XWTFCSHp2Q2tweFpxT1lqVWloaVNuSTVRZlBSS3dIZGJ5UXplSVhlSTNOMl9hNjF6R21iYlFkZ2plTVJvQmc?oc=5": "2026-11-30T14:44:22.460908+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rallies-amid-rising-demand-for-risk-assets-1647870": "2026-11-27T20:33:57.746021+00:00",
   "https://www.fxempire.com/forecasts/article/rba-interest-rate-forecast-inflation-rises-as-australian-growth-slows-1648000": "2026-11-29T07:56:50.116113+00:00",
   "https://www.fxempire.com/forecasts/article/silver-imports-surge-in-india-as-buyers-return-october-data-shows-1647883": "2026-11-27T20:33:57.746021+00:00",
   "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852": "2026-11-30T03:51:59.808553+00:00",
-  "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554": "2026-11-29T16:41:33.127121+00:00",
-  "https://www.investing.com/news/forex-news/sterling-today-pound-edges-higher-as-risk-rebound-offsets-fed-repricing-5053272": "2026-11-27T11:56:06.065938+00:00"
+  "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554": "2026-11-29T16:41:33.127121+00:00"
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "concerns",
-    "crude",
-    "ease",
-    "extends",
-    "growth",
-    "iran",
-    "oil",
-    "provide",
-    "rebound",
-    "support",
-    "tensions",
-    "us"
-   ],
-   "ts": "2026-11-27T11:56:06.065938+00:00"
-  },
   {
    "tok": [
     "bet",
@@ -157,6 +141,35 @@
     "recovery"
    ],
    "ts": "2026-11-30T03:51:59.808553+00:00"
+  },
+  {
+   "tok": [
+    "650",
+    "am",
+    "below",
+    "expectations",
+    "fed",
+    "gold",
+    "kitco",
+    "persist",
+    "report",
+    "silver",
+    "slips",
+    "tightening",
+    "weakens"
+   ],
+   "ts": "2026-11-30T14:44:22.460908+00:00"
+  },
+  {
+   "tok": [
+    "cpi",
+    "expected",
+    "germany",
+    "november",
+    "preliminary",
+    "vs"
+   ],
+   "ts": "2026-11-30T14:44:22.460908+00:00"
   }
  ]
 }
