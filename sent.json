@@ -1,11 +1,11 @@
 {
  "daily": {
-  "2026-11-26": 1,
   "2026-11-27": 3,
   "2026-11-28": 3,
   "2026-11-29": 2,
   "2026-11-30": 3,
-  "2026-12-02": 3
+  "2026-12-02": 3,
+  "2026-12-03": 3
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -43,45 +43,18 @@
  "links": {
   "https://investinglive.com/news/germany-november-preliminary-cpi-2-6-vs-2-7-y-y-expected/": "2026-11-30T14:44:22.460908+00:00",
   "https://investinglive.com/news/investinglive-americas-market-news-wrap-usd-jpy-jumps-as-the-ai-rebound-continues/": "2026-12-01T23:47:03.732645+00:00",
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqalFQMEJZcTRGQUUtck45dzl5MEtzYmFhZURNVVU1NnFwcXZuNG9MQnhoenNBc28yV2RHU18wM3BuT3RpRnJPQ0FKbkNzMmlLbWxUUmduQjdPUFpGSkt3?oc=5": "2026-12-02T19:21:57.227758+00:00",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ0lnbTlUODJyLXV6c1FQcHdpTjRjeHRWSUFVbXZsOUEtMFhzSmpSUDRvYzU5SllLR3NrR0RCN1lCdUpuZi1NV0l0RW0zS1gtcmhMMVY2T1pPdHNCTkFWQlM3V0pqMUdxc0tra3pURjZuZFM4N25kRERyYmdEdVczM1QtTURnd180dGlNZ2tDX2VmcEpnNnRnTHRrQzQyYnFKU0UzYUpEdEtBVjdhcHRfSm5SQ0dBTjNj?oc=5": "2026-12-02T19:21:57.227758+00:00",
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3RQb25JbzdzRVNxRm1ueWVVRW9PcEFQcFFCZUNVbXNoclhCNEMxY3VHUUpIWTFtTXZob3RwMVVtZHp0WGZBUXRnWFZyS1RBTm5UbVhjWFdzTlppWUVUVXRTVy1aclA2b1hvaGplTzFzY0pod0dwZWNTS05XWTFCSHp2Q2tweFpxT1lqVWloaVNuSTVRZlBSS3dIZGJ5UXplSVhlSTNOMl9hNjF6R21iYlFkZ2plTVJvQmc?oc=5": "2026-11-30T14:44:22.460908+00:00",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNWdlOU5jR2ZfcjB4NHQyYjh2eHNqdXNDWVJaclRUZXlSQmE1V2REb1dqc21QbURiQ2pqZXhMXzhJQUFyeC1EUzZfY3A5UnFBZjh1MWZRMWZ0cTRCZGQtYXpzdE1rcFptUHRSNnYtMUxvNzBQUlBWY3ZaVzh6TW5WZ3VJc0FwN284Sm9XMkJWV3N4ZnlWUlkyOUdQN1BXdlJLWHlnenV1N3cxZmxVd3ZlVmJYTTZNLU9yMEtr?oc=5": "2026-12-01T23:47:03.732645+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-pullback-tests-breakout-as-bottoming-pattern-develops-1649015": "2026-12-01T23:47:03.732645+00:00",
-  "https://www.fxempire.com/forecasts/article/rba-interest-rate-forecast-inflation-rises-as-australian-growth-slows-1648000": "2026-11-29T07:56:50.116113+00:00",
+  "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-tests-the-3650-level-1649324": "2026-12-02T19:21:57.227758+00:00",
+  "https://www.fxempire.com/forecasts/article/u-s-dollar-tests-new-highs-as-traders-bet-on-hawkish-fed-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1649305": "2026-12-02T19:21:57.227758+00:00",
   "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852": "2026-11-30T03:51:59.808553+00:00",
-  "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554": "2026-11-29T16:41:33.127121+00:00",
   "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566": "2026-12-01T23:47:03.732645+00:00"
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "australian",
-    "forecast",
-    "growth",
-    "inflation",
-    "interest",
-    "rate",
-    "rba",
-    "rises",
-    "slows"
-   ],
-   "ts": "2026-11-29T07:56:50.116113+00:00"
-  },
-  {
-   "tok": [
-    "2027",
-    "keep",
-    "oil",
-    "opec",
-    "output",
-    "q1",
-    "reuters",
-    "set",
-    "targets",
-    "unchanged"
-   ],
-   "ts": "2026-11-29T16:41:33.127121+00:00"
-  },
   {
    "tok": [
     "await",
@@ -177,6 +150,55 @@
     "wrap"
    ],
    "ts": "2026-12-01T23:47:03.732645+00:00"
+  },
+  {
+   "tok": [
+    "000s",
+    "analysts",
+    "dollar",
+    "falling",
+    "fed",
+    "fuels",
+    "gold",
+    "hawkish",
+    "into",
+    "kitco",
+    "low",
+    "rally",
+    "risks"
+   ],
+   "ts": "2026-12-02T19:21:57.227758+00:00"
+  },
+  {
+   "tok": [
+    "analysis",
+    "bet",
+    "cad",
+    "dollar",
+    "eur",
+    "fed",
+    "gbp",
+    "hawkish",
+    "highs",
+    "jpy",
+    "tests",
+    "traders",
+    "usd"
+   ],
+   "ts": "2026-12-02T19:21:57.227758+00:00"
+  },
+  {
+   "tok": [
+    "3650",
+    "forecasts",
+    "gold",
+    "level",
+    "platinum",
+    "silver",
+    "tests",
+    "xauusd"
+   ],
+   "ts": "2026-12-02T19:21:57.227758+00:00"
   }
  ]
 }
