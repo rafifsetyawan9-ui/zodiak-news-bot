@@ -5,7 +5,7 @@
   "2026-11-30": 3,
   "2026-12-02": 3,
   "2026-12-03": 3,
-  "2026-12-04": 1
+  "2026-12-04": 2
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -49,7 +49,9 @@
   "https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-pullback-tests-breakout-as-bottoming-pattern-develops-1649015": "2026-12-01T23:47:03.732645+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-tests-the-3650-level-1649324": "2026-12-02T19:21:57.227758+00:00",
   "https://www.fxempire.com/forecasts/article/u-s-dollar-tests-new-highs-as-traders-bet-on-hawkish-fed-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1649305": "2026-12-02T19:21:57.227758+00:00",
-  "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566": "2026-12-01T23:47:03.732645+00:00"
+  "https://www.fxempire.com/forecasts/article/usd-jpy-holds-near-161-as-risk-off-sentiment-prevails-ahead-of-us-payrolls-1649736": "2026-12-04T10:16:14.277627+00:00",
+  "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566": "2026-12-01T23:47:03.732645+00:00",
+  "https://www.investing.com/news/forex-news/sterling-today-pound-at-19month-low-as-riskoff-lifts-dollar-us-payrolls-loom-5066644": "2026-12-04T10:16:14.277627+00:00"
  },
  "reminders": {},
  "titles": [
@@ -168,6 +170,22 @@
     "tumbles"
    ],
    "ts": "2026-12-03T20:14:37.655611+00:00"
+  },
+  {
+   "tok": [
+    "161",
+    "holds",
+    "jpy",
+    "near",
+    "off",
+    "payrolls",
+    "prevails",
+    "risk",
+    "sentiment",
+    "us",
+    "usd"
+   ],
+   "ts": "2026-12-04T10:16:14.277627+00:00"
   }
  ]
 }
