@@ -4,7 +4,7 @@
   "2026-12-03": 3,
   "2026-12-04": 2,
   "2026-12-05": 3,
-  "2026-12-07": 5
+  "2026-12-07": 6
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -31,6 +31,7 @@
   "https://www.fxempire.com/forecasts/article/u-s-dollar-pulls-back-as-oil-prices-dive-6-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1642006": 1,
   "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-eyes-101-10-as-gbp-usd-tests-1-3500-ahead-of-boe-1642648": 1,
   "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-usd-cad-usd-chf-and-aud-usd-1646923": 1,
+  "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-usd-jpy-dax-and-platinum-1650390": 1,
   "https://www.fxempire.com/forecasts/article/why-the-ecb-rate-hike-cycle-is-not-over-1641097": 1,
   "https://www.investing.com/news/commodities-news/gold-falls-below-3900-as-december-fed-hike-bets-build-warsh-in-focus-5028296": 1,
   "https://www.investing.com/news/commodities-news/gold-holds-near-4130-as-oil-retreat-eases-inflation-concerns-5013846": 1,
@@ -45,30 +46,13 @@
   "https://investinglive.com/central-banks/ecb-hike-probably-necessary-in-december-with-inflation-at-3-7-says-moulin/": "2026-12-06T23:18:22.911308+00:00",
   "https://investinglive.com/central-banks/markets-price-a-december-boe-hike-economists-don-t-can-bailey-settle-it/": "2026-12-07T04:23:28.487473+00:00",
   "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-rebound-faces-a-fed-hike-and-cpi-test-1650105": "2026-12-07T04:23:28.487473+00:00",
+  "https://www.fxempire.com/forecasts/article/gold-xauusd-price-forecast-can-the-rebound-survive-the-fed-and-cpi-1650235": "2026-12-07T15:54:44.323963+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-from-session-lows-after-nfp-report-1649903": "2026-12-04T19:17:36.084921+00:00",
   "https://www.fxempire.com/forecasts/article/natural-gas-wti-oil-brent-oil-forecasts-oil-retreats-as-traders-close-positions-ahead-of-the-weekend-1649932": "2026-12-04T19:17:36.084921+00:00",
-  "https://www.fxempire.com/forecasts/article/u-s-dollar-retreats-after-weak-nfp-report-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1649858": "2026-12-04T19:17:36.084921+00:00",
-  "https://www.fxempire.com/forecasts/article/usd-jpy-holds-near-161-as-risk-off-sentiment-prevails-ahead-of-us-payrolls-1649736": "2026-12-04T10:16:14.277627+00:00",
-  "https://www.investing.com/news/forex-news/sterling-today-pound-at-19month-low-as-riskoff-lifts-dollar-us-payrolls-loom-5066644": "2026-12-04T10:16:14.277627+00:00"
+  "https://www.fxempire.com/forecasts/article/u-s-dollar-retreats-after-weak-nfp-report-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1649858": "2026-12-04T19:17:36.084921+00:00"
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "161",
-    "holds",
-    "jpy",
-    "near",
-    "off",
-    "payrolls",
-    "prevails",
-    "risk",
-    "sentiment",
-    "us",
-    "usd"
-   ],
-   "ts": "2026-12-04T10:16:14.277627+00:00"
-  },
   {
    "tok": [
     "forecasts",
@@ -193,6 +177,20 @@
     "settle"
    ],
    "ts": "2026-12-07T04:23:28.487473+00:00"
+  },
+  {
+   "tok": [
+    "can",
+    "cpi",
+    "fed",
+    "forecast",
+    "gold",
+    "price",
+    "rebound",
+    "survive",
+    "xauusd"
+   ],
+   "ts": "2026-12-07T15:54:44.323963+00:00"
   }
  ]
 }
