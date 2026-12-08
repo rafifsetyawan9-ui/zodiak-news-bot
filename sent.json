@@ -4,7 +4,8 @@
   "2026-12-03": 3,
   "2026-12-04": 2,
   "2026-12-05": 3,
-  "2026-12-07": 6
+  "2026-12-07": 6,
+  "2026-12-08": 3
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -44,63 +45,15 @@
   "https://investinglive.com/central-banks/all-35-economists-see-the-rba-holding-at-4-85-this-week-with-two-cuts-expected-in-2027/": "2026-12-06T23:18:22.911308+00:00",
   "https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/": "2026-12-06T23:18:22.911308+00:00",
   "https://investinglive.com/central-banks/ecb-hike-probably-necessary-in-december-with-inflation-at-3-7-says-moulin/": "2026-12-06T23:18:22.911308+00:00",
+  "https://investinglive.com/central-banks/goldman-brings-first-rba-cut-forward-to-august-2027-as-business-conditions-slump/": "2026-12-08T04:43:56.710052+00:00",
   "https://investinglive.com/central-banks/markets-price-a-december-boe-hike-economists-don-t-can-bailey-settle-it/": "2026-12-07T04:23:28.487473+00:00",
+  "https://investinglive.com/commodities/gold-and-silver-won-t-bottom-until-the-dollar-index-tops-110-says-strategist-garner/": "2026-12-08T04:43:56.710052+00:00",
+  "https://investinglive.com/news/china-s-exports-rise-30-in-november-as-imports-surge-42-and-crude-buying-jumps/": "2026-12-08T04:43:56.710052+00:00",
   "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-rebound-faces-a-fed-hike-and-cpi-test-1650105": "2026-12-07T04:23:28.487473+00:00",
-  "https://www.fxempire.com/forecasts/article/gold-xauusd-price-forecast-can-the-rebound-survive-the-fed-and-cpi-1650235": "2026-12-07T15:54:44.323963+00:00",
-  "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-from-session-lows-after-nfp-report-1649903": "2026-12-04T19:17:36.084921+00:00",
-  "https://www.fxempire.com/forecasts/article/natural-gas-wti-oil-brent-oil-forecasts-oil-retreats-as-traders-close-positions-ahead-of-the-weekend-1649932": "2026-12-04T19:17:36.084921+00:00",
-  "https://www.fxempire.com/forecasts/article/u-s-dollar-retreats-after-weak-nfp-report-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1649858": "2026-12-04T19:17:36.084921+00:00"
+  "https://www.fxempire.com/forecasts/article/gold-xauusd-price-forecast-can-the-rebound-survive-the-fed-and-cpi-1650235": "2026-12-07T15:54:44.323963+00:00"
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "forecasts",
-    "from",
-    "gold",
-    "lows",
-    "nfp",
-    "platinum",
-    "rebounds",
-    "report",
-    "session",
-    "silver",
-    "xauusd"
-   ],
-   "ts": "2026-12-04T19:17:36.084921+00:00"
-  },
-  {
-   "tok": [
-    "brent",
-    "close",
-    "forecasts",
-    "gas",
-    "natural",
-    "oil",
-    "positions",
-    "retreats",
-    "traders",
-    "weekend",
-    "wti"
-   ],
-   "ts": "2026-12-04T19:17:36.084921+00:00"
-  },
-  {
-   "tok": [
-    "analysis",
-    "cad",
-    "dollar",
-    "eur",
-    "gbp",
-    "jpy",
-    "nfp",
-    "report",
-    "retreats",
-    "usd",
-    "weak"
-   ],
-   "ts": "2026-12-04T19:17:36.084921+00:00"
-  },
   {
    "tok": [
     "december",
@@ -191,6 +144,54 @@
     "xauusd"
    ],
    "ts": "2026-12-07T15:54:44.323963+00:00"
+  },
+  {
+   "tok": [
+    "110",
+    "bottom",
+    "dollar",
+    "garner",
+    "gold",
+    "index",
+    "silver",
+    "strategist",
+    "tops",
+    "until",
+    "won"
+   ],
+   "ts": "2026-12-08T04:43:56.710052+00:00"
+  },
+  {
+   "tok": [
+    "30",
+    "42",
+    "buying",
+    "china",
+    "crude",
+    "exports",
+    "imports",
+    "jumps",
+    "november",
+    "rise",
+    "surge"
+   ],
+   "ts": "2026-12-08T04:43:56.710052+00:00"
+  },
+  {
+   "tok": [
+    "2027",
+    "august",
+    "brings",
+    "business",
+    "conditions",
+    "cut",
+    "first",
+    "forward",
+    "goldman",
+    "rba",
+    "slump"
+   ],
+   "ts": "2026-12-08T04:43:56.710052+00:00"
   }
  ]
 }
