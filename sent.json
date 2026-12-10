@@ -1,11 +1,11 @@
 {
  "daily": {
-  "2026-12-03": 3,
   "2026-12-04": 2,
   "2026-12-05": 3,
   "2026-12-07": 6,
   "2026-12-08": 6,
-  "2026-12-09": 3
+  "2026-12-09": 3,
+  "2026-12-10": 3
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -43,101 +43,22 @@
   "https://www.investing.com/news/forex-news/sterling-today-pound-slips-ahead-of-boe-decision-as-dollar-slide-pauses-5003115": 1
  },
  "links": {
-  "https://investinglive.com/central-banks/all-35-economists-see-the-rba-holding-at-4-85-this-week-with-two-cuts-expected-in-2027/": "2026-12-06T23:18:22.911308+00:00",
-  "https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/": "2026-12-06T23:18:22.911308+00:00",
-  "https://investinglive.com/central-banks/ecb-hike-probably-necessary-in-december-with-inflation-at-3-7-says-moulin/": "2026-12-06T23:18:22.911308+00:00",
   "https://investinglive.com/central-banks/goldman-brings-first-rba-cut-forward-to-august-2027-as-business-conditions-slump/": "2026-12-08T04:43:56.710052+00:00",
   "https://investinglive.com/central-banks/japan-factory-mood-slips-from-5-year-high-in-reuters-tankan-a-warning-for-the-boj-survey/": "2026-12-09T01:42:11.241771+00:00",
-  "https://investinglive.com/central-banks/markets-price-a-december-boe-hike-economists-don-t-can-bailey-settle-it/": "2026-12-07T04:23:28.487473+00:00",
   "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6698-reuters-estimate/": "2026-12-09T01:42:11.241771+00:00",
+  "https://investinglive.com/central-banks/two-more-then-done-uob-lifts-its-fed-call-to-hikes-in-january-and-march-2027/": "2026-12-10T04:34:55.362509+00:00",
   "https://investinglive.com/commodities/gold-and-silver-won-t-bottom-until-the-dollar-index-tops-110-says-strategist-garner/": "2026-12-08T04:43:56.710052+00:00",
   "https://investinglive.com/commodities/riyadh-tower-hit-in-reported-houthi-strike-as-2-more-tankers-burn-in-hormuz-oil-on-alert/": "2026-12-09T01:42:11.241771+00:00",
   "https://investinglive.com/news/china-s-exports-rise-30-in-november-as-imports-surge-42-and-crude-buying-jumps/": "2026-12-08T04:43:56.710052+00:00",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUl9yN09jdFZKdC03VEdDNDNadWRma0pmTXpVc2o5VXJkeEs0cUwwX2VKZ3pGQWh0cy1wV0FPZjdCQ193MzFiaWE0R216ZDdHNFpnNV80TWhtbEE2Vmg3SjlmbTF2ZVNac29tUk82V2lycEdlWWh0Zmw2c3RkZUFtaW9GWXJXazQ?oc=5": "2026-12-10T04:34:55.362509+00:00",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdnlJaW93LVpib0ZrU0FaZEFaYlRGN2VvMHAyQTFNRDlJM1hXX0M2TW1aSkJuNFhXSTdUS2xKM2lxbkpfaFF5OWx0TUh5YTJVbEFMcm1lb3Q0ZkR4N29oenhQMG84UnFKS1VRWU00R0dQSmc2ZV9WbTVKMkFYcUtndjN3anhyUHJEekNxRDkwUmpZbmFmeVRrSENLQl9rWk05cGc?oc=5": "2026-12-08T15:58:30.446110+00:00",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcC1JNFByOG5Wa2FCYXJEYTZkLVpIaDNIODFaVTRJMFFZYWdpal9qbmo5YW5SMFJJVzhMa3Z3LXN3Y1NLa2NOLTJjZjV0eVlwU2RwY2hKYzBjOTlTR3ZsU0k1RXJteVE1Tl9sRENLdElBanhwcFRJVmp4c1R6Ujl2cXJRcUJfYkRDV3llcUdPNjRDcEhoUjU4R3ZzeEVkVXNVMVJaMGp4bTktTGlJU3NIanE2UF9nVHZM?oc=5": "2026-12-08T15:58:30.446110+00:00",
-  "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-rebound-faces-a-fed-hike-and-cpi-test-1650105": "2026-12-07T04:23:28.487473+00:00",
   "https://www.fxempire.com/forecasts/article/gold-prices-face-downside-risk-as-the-fed-prepares-to-set-rates-1650601": "2026-12-08T15:58:30.446110+00:00",
-  "https://www.fxempire.com/forecasts/article/gold-xauusd-price-forecast-can-the-rebound-survive-the-fed-and-cpi-1650235": "2026-12-07T15:54:44.323963+00:00"
+  "https://www.fxempire.com/forecasts/article/gold-xauusd-price-forecast-can-the-rebound-survive-the-fed-and-cpi-1650235": "2026-12-07T15:54:44.323963+00:00",
+  "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107": "2026-12-10T04:34:55.362509+00:00"
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "december",
-    "ecb",
-    "hike",
-    "inflation",
-    "moulin",
-    "necessary",
-    "probably"
-   ],
-   "ts": "2026-12-06T23:18:22.911308+00:00"
-  },
-  {
-   "tok": [
-    "boj",
-    "it",
-    "june",
-    "lift",
-    "next",
-    "rates",
-    "sight",
-    "tells",
-    "tokyo",
-    "week",
-    "will"
-   ],
-   "ts": "2026-12-06T23:18:22.911308+00:00"
-  },
-  {
-   "tok": [
-    "2027",
-    "35",
-    "85",
-    "all",
-    "cuts",
-    "economists",
-    "expected",
-    "holding",
-    "rba",
-    "see",
-    "this",
-    "two",
-    "week"
-   ],
-   "ts": "2026-12-06T23:18:22.911308+00:00"
-  },
-  {
-   "tok": [
-    "cpi",
-    "faces",
-    "fed",
-    "forecast",
-    "gold",
-    "hike",
-    "price",
-    "rebound",
-    "silver",
-    "test"
-   ],
-   "ts": "2026-12-07T04:23:28.487473+00:00"
-  },
-  {
-   "tok": [
-    "bailey",
-    "boe",
-    "can",
-    "december",
-    "don",
-    "economists",
-    "hike",
-    "it",
-    "markets",
-    "price",
-    "settle"
-   ],
-   "ts": "2026-12-07T04:23:28.487473+00:00"
-  },
   {
    "tok": [
     "can",
@@ -294,6 +215,52 @@
     "year"
    ],
    "ts": "2026-12-09T01:42:11.241771+00:00"
+  },
+  {
+   "tok": [
+    "2027",
+    "call",
+    "done",
+    "fed",
+    "hikes",
+    "its",
+    "january",
+    "lifts",
+    "march",
+    "more",
+    "then",
+    "two",
+    "uob"
+   ],
+   "ts": "2026-12-10T04:34:55.362509+00:00"
+  },
+  {
+   "tok": [
+    "despite",
+    "gold",
+    "hike",
+    "kitco",
+    "rally",
+    "rate",
+    "silver"
+   ],
+   "ts": "2026-12-10T04:34:55.362509+00:00"
+  },
+  {
+   "tok": [
+    "asia",
+    "dollar",
+    "fed",
+    "firms",
+    "fx",
+    "hike",
+    "hovers",
+    "intervention",
+    "near",
+    "yen",
+    "zone"
+   ],
+   "ts": "2026-12-10T04:34:55.362509+00:00"
   }
  ]
 }
