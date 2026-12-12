@@ -5,7 +5,8 @@
   "2026-12-09": 3,
   "2026-12-10": 3,
   "2026-12-11": 3,
-  "2026-12-12": 1
+  "2026-12-12": 1,
+  "2026-12-13": 1
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -47,6 +48,7 @@
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUl9yN09jdFZKdC03VEdDNDNadWRma0pmTXpVc2o5VXJkeEs0cUwwX2VKZ3pGQWh0cy1wV0FPZjdCQ193MzFiaWE0R216ZDdHNFpnNV80TWhtbEE2Vmg3SjlmbTF2ZVNac29tUk82V2lycEdlWWh0Zmw2c3RkZUFtaW9GWXJXazQ?oc=5": "2026-12-10T04:34:55.362509+00:00",
   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTG5YekFZTjBna2ZFZUx1YzBETVI3eFJFdkZ2a3A3c0FzcG41Smo1UEgyMzN3dkR5ZkY5cldQeEZ0Qlh4T1NBV0dlUEpDUU1qSVJJeXZCTUNiV0ZNWDZTSl9rTFVwbWRQMjBzT3FIVS1WV2h3RUJhQnBTQUoxdWtSenk5ckdGd2IzSDNPMlg0dmhPdVJn?oc=5": "2026-12-12T03:24:31.125048+00:00",
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOHlxVGYyZXBnd2p1YXNRYmhjVEttXzBVTVN5YnBuSG5FNy12bVhvZ080TmhNM3dhUnJVRVNuWU45Qnh5WTV3R3NOTHMyWWk0N19aNWVlemRsaWJmU3VraER6bmx5MHVGaUlaUmZoR19JUnNyUG1RQ2U2dGhEMk5BNFdtRkxiOENyM2lYWEoyaXdVeVlJQzJoS1dBQ3lKN2lJM3dqbE45ZWt2QllaczFLSHp1dnVoc1E?oc=5": "2026-12-10T20:12:32.211451+00:00",
+  "https://www.fxempire.com/forecasts/article/dow-jones-forecast-pressure-builds-below-50000-after-fed-hike-1651871": "2026-12-12T18:40:36.260533+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-dives-2-5-as-dollar-tests-yearly-highs-1651373": "2026-12-10T20:12:32.211451+00:00",
   "https://www.fxempire.com/forecasts/article/nasdaq-index-sp500-dow-jones-forecasts-nasdaq-dives-after-cpi-report-1651413": "2026-12-10T20:12:32.211451+00:00",
   "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107": "2026-12-10T04:34:55.362509+00:00"
@@ -157,6 +159,21 @@
     "while"
    ],
    "ts": "2026-12-12T03:24:31.125048+00:00"
+  },
+  {
+   "tok": [
+    "000",
+    "50",
+    "below",
+    "builds",
+    "dow",
+    "fed",
+    "forecast",
+    "hike",
+    "jones",
+    "pressure"
+   ],
+   "ts": "2026-12-12T18:40:36.260533+00:00"
   }
  ]
 }
