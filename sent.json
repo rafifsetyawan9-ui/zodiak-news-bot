@@ -1,12 +1,12 @@
 {
  "daily": {
-  "2026-12-07": 6,
   "2026-12-08": 6,
   "2026-12-09": 3,
   "2026-12-10": 3,
   "2026-12-11": 3,
   "2026-12-12": 1,
-  "2026-12-13": 1
+  "2026-12-13": 1,
+  "2026-12-14": 3
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -44,59 +44,14 @@
   "https://www.investing.com/news/forex-news/sterling-today-pound-slips-ahead-of-boe-decision-as-dollar-slide-pauses-5003115": 1
  },
  "links": {
+  "https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/": "2026-12-13T23:10:41.651044+00:00",
+  "https://investinglive.com/central-banks/fed-s-kashkari-says-inflation-is-still-way-too-high-after-two-hikes-more-seen-in-2027/": "2026-12-13T23:10:41.651044+00:00",
+  "https://investinglive.com/commodities/jefferies-wood-sees-gold-bottoming-near-3-500-as-central-banks-buy-675-tonnes/": "2026-12-13T23:10:41.651044+00:00",
   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTG5YekFZTjBna2ZFZUx1YzBETVI3eFJFdkZ2a3A3c0FzcG41Smo1UEgyMzN3dkR5ZkY5cldQeEZ0Qlh4T1NBV0dlUEpDUU1qSVJJeXZCTUNiV0ZNWDZTSl9rTFVwbWRQMjBzT3FIVS1WV2h3RUJhQnBTQUoxdWtSenk5ckdGd2IzSDNPMlg0dmhPdVJn?oc=5": "2026-12-12T03:24:31.125048+00:00",
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOHlxVGYyZXBnd2p1YXNRYmhjVEttXzBVTVN5YnBuSG5FNy12bVhvZ080TmhNM3dhUnJVRVNuWU45Qnh5WTV3R3NOTHMyWWk0N19aNWVlemRsaWJmU3VraER6bmx5MHVGaUlaUmZoR19JUnNyUG1RQ2U2dGhEMk5BNFdtRkxiOENyM2lYWEoyaXdVeVlJQzJoS1dBQ3lKN2lJM3dqbE45ZWt2QllaczFLSHp1dnVoc1E?oc=5": "2026-12-10T20:12:32.211451+00:00",
-  "https://www.fxempire.com/forecasts/article/dow-jones-forecast-pressure-builds-below-50000-after-fed-hike-1651871": "2026-12-12T18:40:36.260533+00:00",
-  "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-dives-2-5-as-dollar-tests-yearly-highs-1651373": "2026-12-10T20:12:32.211451+00:00",
-  "https://www.fxempire.com/forecasts/article/nasdaq-index-sp500-dow-jones-forecasts-nasdaq-dives-after-cpi-report-1651413": "2026-12-10T20:12:32.211451+00:00"
+  "https://www.fxempire.com/forecasts/article/dow-jones-forecast-pressure-builds-below-50000-after-fed-hike-1651871": "2026-12-12T18:40:36.260533+00:00"
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "fear",
-    "fed",
-    "gold",
-    "hyperfocus",
-    "inflation",
-    "kitco",
-    "looks",
-    "mistake",
-    "resilient",
-    "some",
-    "still"
-   ],
-   "ts": "2026-12-10T20:12:32.211451+00:00"
-  },
-  {
-   "tok": [
-    "dives",
-    "dollar",
-    "forecasts",
-    "gold",
-    "highs",
-    "platinum",
-    "silver",
-    "tests",
-    "xauusd",
-    "yearly"
-   ],
-   "ts": "2026-12-10T20:12:32.211451+00:00"
-  },
-  {
-   "tok": [
-    "cpi",
-    "dives",
-    "dow",
-    "forecasts",
-    "index",
-    "jones",
-    "nasdaq",
-    "report",
-    "sp500"
-   ],
-   "ts": "2026-12-10T20:12:32.211451+00:00"
-  },
   {
    "tok": [
     "chart",
@@ -125,6 +80,55 @@
     "pressure"
    ],
    "ts": "2026-12-12T18:40:36.260533+00:00"
+  },
+  {
+   "tok": [
+    "2027",
+    "fed",
+    "high",
+    "hikes",
+    "inflation",
+    "kashkari",
+    "more",
+    "seen",
+    "still",
+    "too",
+    "two",
+    "way"
+   ],
+   "ts": "2026-12-13T23:10:41.651044+00:00"
+  },
+  {
+   "tok": [
+    "before",
+    "boj",
+    "expected",
+    "friday",
+    "hike",
+    "preview",
+    "tankan",
+    "things",
+    "three",
+    "watch"
+   ],
+   "ts": "2026-12-13T23:10:41.651044+00:00"
+  },
+  {
+   "tok": [
+    "500",
+    "675",
+    "banks",
+    "bottoming",
+    "buy",
+    "central",
+    "gold",
+    "jefferies",
+    "near",
+    "sees",
+    "tonnes",
+    "wood"
+   ],
+   "ts": "2026-12-13T23:10:41.651044+00:00"
   }
  ]
 }
