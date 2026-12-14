@@ -6,7 +6,7 @@
   "2026-12-11": 3,
   "2026-12-12": 1,
   "2026-12-13": 1,
-  "2026-12-14": 3
+  "2026-12-14": 5
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -47,8 +47,10 @@
   "https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/": "2026-12-13T23:10:41.651044+00:00",
   "https://investinglive.com/central-banks/fed-s-kashkari-says-inflation-is-still-way-too-high-after-two-hikes-more-seen-in-2027/": "2026-12-13T23:10:41.651044+00:00",
   "https://investinglive.com/commodities/jefferies-wood-sees-gold-bottoming-near-3-500-as-central-banks-buy-675-tonnes/": "2026-12-13T23:10:41.651044+00:00",
+  "https://investinglive.com/cryptocurrency/bitcoin-s-recovery-stalls-as-hawkish-fed-and-geopolitical-uncertainty-limit-the-upside/": "2026-12-14T10:41:54.222321+00:00",
   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTG5YekFZTjBna2ZFZUx1YzBETVI3eFJFdkZ2a3A3c0FzcG41Smo1UEgyMzN3dkR5ZkY5cldQeEZ0Qlh4T1NBV0dlUEpDUU1qSVJJeXZCTUNiV0ZNWDZTSl9rTFVwbWRQMjBzT3FIVS1WV2h3RUJhQnBTQUoxdWtSenk5ckdGd2IzSDNPMlg0dmhPdVJn?oc=5": "2026-12-12T03:24:31.125048+00:00",
-  "https://www.fxempire.com/forecasts/article/dow-jones-forecast-pressure-builds-below-50000-after-fed-hike-1651871": "2026-12-12T18:40:36.260533+00:00"
+  "https://www.fxempire.com/forecasts/article/dow-jones-forecast-pressure-builds-below-50000-after-fed-hike-1651871": "2026-12-12T18:40:36.260533+00:00",
+  "https://www.fxempire.com/forecasts/article/gold-price-forecast-credit-stress-adds-risk-as-fed-hike-fears-persist-1652042": "2026-12-14T10:41:54.222321+00:00"
  },
  "reminders": {},
  "titles": [
@@ -129,6 +131,36 @@
     "wood"
    ],
    "ts": "2026-12-13T23:10:41.651044+00:00"
+  },
+  {
+   "tok": [
+    "adds",
+    "credit",
+    "fears",
+    "fed",
+    "forecast",
+    "gold",
+    "hike",
+    "persist",
+    "price",
+    "risk",
+    "stress"
+   ],
+   "ts": "2026-12-14T10:41:54.222321+00:00"
+  },
+  {
+   "tok": [
+    "bitcoin",
+    "fed",
+    "geopolitical",
+    "hawkish",
+    "limit",
+    "recovery",
+    "stalls",
+    "uncertainty",
+    "upside"
+   ],
+   "ts": "2026-12-14T10:41:54.222321+00:00"
   }
  ]
 }
