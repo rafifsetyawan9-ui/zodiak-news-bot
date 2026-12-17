@@ -1,12 +1,12 @@
 {
  "daily": {
-  "2026-12-11": 3,
   "2026-12-12": 1,
   "2026-12-13": 1,
   "2026-12-14": 5,
   "2026-12-15": 2,
   "2026-12-16": 6,
-  "2026-12-17": 9
+  "2026-12-17": 9,
+  "2026-12-18": 3
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -55,10 +55,14 @@
   "https://investinglive.com/news/what-are-the-main-events-for-today-109/": "2026-12-17T08:52:21.049830+00:00",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbXhhZmhnVC1qNkU2M1dORW5sYkNINjI2dnVGV0RhQUxaaHZpei13R21lMzZOUU53dE51dTBPV2pEZWdKMkxKSGFKZkZPQzFNMzBxb2huSHZmS01zRGdZWk9wb2ZsMG9TMUxJZHZNTW83RlFTLWF3dTVHMXdSZnRJTEZSRTU0YUd3TDlCWmwwWGpqN3cyQmRtSXZqbDl3Tm9xaWlFaHl5dWxyMWlnNnY1V0tVS2xmRHRf?oc=5": "2026-12-16T14:45:16.541928+00:00",
   "https://www.fxempire.com/forecasts/article/gold-price-outlook-rallies-not-trusted-as-real-yields-stay-high-1652880": "2026-12-16T14:45:16.541928+00:00",
+  "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-as-boe-leaves-interest-rate-unchanged-1653302": "2026-12-17T19:57:45.252567+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-rba-reveals-36-tonne-sale-can-gold-hold-3652-72-1652363": "2026-12-15T07:57:47.598554+00:00",
+  "https://www.fxempire.com/forecasts/article/natural-gas-wti-oil-brent-oil-forecasts-oil-soars-as-iran-attacks-another-vessel-in-hormuz-1653308": "2026-12-17T19:57:45.252567+00:00",
   "https://www.fxempire.com/forecasts/article/santa-rally-in-doubt-boe-ecb-take-centre-stage-1653097": "2026-12-17T08:52:21.049830+00:00",
+  "https://www.fxempire.com/forecasts/article/u-s-dollar-retreats-as-traders-focus-on-boe-ecb-decisions-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1653284": "2026-12-17T19:57:45.252567+00:00",
   "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-holds-106-38-as-eur-usd-gbp-usd-wait-on-ecb-and-boe-1653087": "2026-12-17T08:52:21.049830+00:00",
   "https://www.fxempire.com/forecasts/article/xrp-price-prediction-xrp-aims-for-new-low-as-selling-pressure-ramps-up-at-0-76-1652870": "2026-12-16T14:45:16.541928+00:00",
+  "https://www.fxempire.com/forecasts/article/xrp-price-prediction-xrp-could-recover-to-80-cents-before-the-downtrend-resumes-1653224": "2026-12-17T19:57:45.252567+00:00",
   "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443": "2026-12-17T02:38:15.381665+00:00",
   "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837": "2026-12-16T22:23:03.243499+00:00",
   "https://www.investing.com/news/commodities-news/gold-rises-as-lower-oil-prices-ease-inflation-concerns-dollar-caps-gains-5086373": "2026-12-15T07:57:47.598554+00:00",
@@ -336,6 +340,57 @@
     "what"
    ],
    "ts": "2026-12-17T08:52:21.049830+00:00"
+  },
+  {
+   "tok": [
+    "boe",
+    "forecasts",
+    "gold",
+    "interest",
+    "leaves",
+    "platinum",
+    "rate",
+    "rebounds",
+    "silver",
+    "unchanged",
+    "xauusd"
+   ],
+   "ts": "2026-12-17T19:57:45.252567+00:00"
+  },
+  {
+   "tok": [
+    "analysis",
+    "boe",
+    "cad",
+    "decisions",
+    "dollar",
+    "ecb",
+    "eur",
+    "focus",
+    "gbp",
+    "jpy",
+    "retreats",
+    "traders",
+    "usd"
+   ],
+   "ts": "2026-12-17T19:57:45.252567+00:00"
+  },
+  {
+   "tok": [
+    "another",
+    "attacks",
+    "brent",
+    "forecasts",
+    "gas",
+    "hormuz",
+    "iran",
+    "natural",
+    "oil",
+    "soars",
+    "vessel",
+    "wti"
+   ],
+   "ts": "2026-12-17T19:57:45.252567+00:00"
   }
  ]
 }
