@@ -6,7 +6,7 @@
   "2026-12-14": 5,
   "2026-12-15": 2,
   "2026-12-16": 6,
-  "2026-12-17": 6
+  "2026-12-17": 9
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -52,10 +52,13 @@
   "https://investinglive.com/news/australia-set-for-slower-growth-into-2027-as-westpac-leading-index-stays-below-trend/": "2026-12-16T03:29:10.011050+00:00",
   "https://investinglive.com/news/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/": "2026-12-16T22:23:03.243499+00:00",
   "https://investinglive.com/news/japan-flash-pmi-rises-to-four-month-high-of-53-0-but-confidence-is-weakest-since-2020/": "2026-12-16T03:29:10.011050+00:00",
+  "https://investinglive.com/news/what-are-the-main-events-for-today-109/": "2026-12-17T08:52:21.049830+00:00",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbXhhZmhnVC1qNkU2M1dORW5sYkNINjI2dnVGV0RhQUxaaHZpei13R21lMzZOUU53dE51dTBPV2pEZWdKMkxKSGFKZkZPQzFNMzBxb2huSHZmS01zRGdZWk9wb2ZsMG9TMUxJZHZNTW83RlFTLWF3dTVHMXdSZnRJTEZSRTU0YUd3TDlCWmwwWGpqN3cyQmRtSXZqbDl3Tm9xaWlFaHl5dWxyMWlnNnY1V0tVS2xmRHRf?oc=5": "2026-12-16T14:45:16.541928+00:00",
   "https://www.fxempire.com/forecasts/article/gold-price-forecast-credit-stress-adds-risk-as-fed-hike-fears-persist-1652042": "2026-12-14T10:41:54.222321+00:00",
   "https://www.fxempire.com/forecasts/article/gold-price-outlook-rallies-not-trusted-as-real-yields-stay-high-1652880": "2026-12-16T14:45:16.541928+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-rba-reveals-36-tonne-sale-can-gold-hold-3652-72-1652363": "2026-12-15T07:57:47.598554+00:00",
+  "https://www.fxempire.com/forecasts/article/santa-rally-in-doubt-boe-ecb-take-centre-stage-1653097": "2026-12-17T08:52:21.049830+00:00",
+  "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-holds-106-38-as-eur-usd-gbp-usd-wait-on-ecb-and-boe-1653087": "2026-12-17T08:52:21.049830+00:00",
   "https://www.fxempire.com/forecasts/article/xrp-price-prediction-xrp-aims-for-new-low-as-selling-pressure-ramps-up-at-0-76-1652870": "2026-12-16T14:45:16.541928+00:00",
   "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443": "2026-12-17T02:38:15.381665+00:00",
   "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837": "2026-12-16T22:23:03.243499+00:00",
@@ -323,6 +326,47 @@
     "third"
    ],
    "ts": "2026-12-17T02:38:15.381665+00:00"
+  },
+  {
+   "tok": [
+    "106",
+    "38",
+    "boe",
+    "dollar",
+    "dxy",
+    "ecb",
+    "eur",
+    "forecast",
+    "gbp",
+    "holds",
+    "price",
+    "us",
+    "usd",
+    "wait"
+   ],
+   "ts": "2026-12-17T08:52:21.049830+00:00"
+  },
+  {
+   "tok": [
+    "boe",
+    "centre",
+    "doubt",
+    "ecb",
+    "rally",
+    "santa",
+    "stage",
+    "take"
+   ],
+   "ts": "2026-12-17T08:52:21.049830+00:00"
+  },
+  {
+   "tok": [
+    "events",
+    "main",
+    "today",
+    "what"
+   ],
+   "ts": "2026-12-17T08:52:21.049830+00:00"
   }
  ]
 }
