@@ -6,7 +6,7 @@
   "2026-12-14": 5,
   "2026-12-15": 2,
   "2026-12-16": 6,
-  "2026-12-17": 3
+  "2026-12-17": 6
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -44,10 +44,9 @@
   "https://www.investing.com/news/forex-news/sterling-today-pound-slips-ahead-of-boe-decision-as-dollar-slide-pauses-5003115": 1
  },
  "links": {
-  "https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/": "2026-12-13T23:10:41.651044+00:00",
-  "https://investinglive.com/central-banks/fed-s-kashkari-says-inflation-is-still-way-too-high-after-two-hikes-more-seen-in-2027/": "2026-12-13T23:10:41.651044+00:00",
+  "https://investinglive.com/central-banks/ecb-set-to-lift-rates-to-2-75-but-is-the-third-hike-of-2026-also-the-last/": "2026-12-17T02:38:15.381665+00:00",
   "https://investinglive.com/central-banks/the-central-bank-bonanza-rolls-on-with-boe-ecb-and-boj-up-next-this-week/": "2026-12-15T07:57:47.598554+00:00",
-  "https://investinglive.com/commodities/jefferies-wood-sees-gold-bottoming-near-3-500-as-central-banks-buy-675-tonnes/": "2026-12-13T23:10:41.651044+00:00",
+  "https://investinglive.com/commodities/gold-may-have-a-renewed-source-of-support-fear-that-ai-could-break-encryption/": "2026-12-17T02:38:15.381665+00:00",
   "https://investinglive.com/commodities/state-street-sees-central-banks-buying-876-tonnes-of-gold-in-2027-as-dollar-share-slips/": "2026-12-16T03:29:10.011050+00:00",
   "https://investinglive.com/cryptocurrency/bitcoin-s-recovery-stalls-as-hawkish-fed-and-geopolitical-uncertainty-limit-the-upside/": "2026-12-14T10:41:54.222321+00:00",
   "https://investinglive.com/news/australia-set-for-slower-growth-into-2027-as-westpac-leading-index-stays-below-trend/": "2026-12-16T03:29:10.011050+00:00",
@@ -58,61 +57,13 @@
   "https://www.fxempire.com/forecasts/article/gold-price-outlook-rallies-not-trusted-as-real-yields-stay-high-1652880": "2026-12-16T14:45:16.541928+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-rba-reveals-36-tonne-sale-can-gold-hold-3652-72-1652363": "2026-12-15T07:57:47.598554+00:00",
   "https://www.fxempire.com/forecasts/article/xrp-price-prediction-xrp-aims-for-new-low-as-selling-pressure-ramps-up-at-0-76-1652870": "2026-12-16T14:45:16.541928+00:00",
+  "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443": "2026-12-17T02:38:15.381665+00:00",
   "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837": "2026-12-16T22:23:03.243499+00:00",
   "https://www.investing.com/news/commodities-news/gold-rises-as-lower-oil-prices-ease-inflation-concerns-dollar-caps-gains-5086373": "2026-12-15T07:57:47.598554+00:00",
   "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908": "2026-12-16T22:23:03.243499+00:00"
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "2027",
-    "fed",
-    "high",
-    "hikes",
-    "inflation",
-    "kashkari",
-    "more",
-    "seen",
-    "still",
-    "too",
-    "two",
-    "way"
-   ],
-   "ts": "2026-12-13T23:10:41.651044+00:00"
-  },
-  {
-   "tok": [
-    "before",
-    "boj",
-    "expected",
-    "friday",
-    "hike",
-    "preview",
-    "tankan",
-    "things",
-    "three",
-    "watch"
-   ],
-   "ts": "2026-12-13T23:10:41.651044+00:00"
-  },
-  {
-   "tok": [
-    "500",
-    "675",
-    "banks",
-    "bottoming",
-    "buy",
-    "central",
-    "gold",
-    "jefferies",
-    "near",
-    "sees",
-    "tonnes",
-    "wood"
-   ],
-   "ts": "2026-12-13T23:10:41.651044+00:00"
-  },
   {
    "tok": [
     "adds",
@@ -323,6 +274,55 @@
     "yields"
    ],
    "ts": "2026-12-16T22:23:03.243499+00:00"
+  },
+  {
+   "tok": [
+    "bets",
+    "but",
+    "dollar",
+    "edges",
+    "fed",
+    "gold",
+    "higher",
+    "hike",
+    "limit",
+    "stronger",
+    "upside"
+   ],
+   "ts": "2026-12-17T02:38:15.381665+00:00"
+  },
+  {
+   "tok": [
+    "ai",
+    "break",
+    "could",
+    "encryption",
+    "fear",
+    "gold",
+    "have",
+    "may",
+    "renewed",
+    "source",
+    "support",
+    "that"
+   ],
+   "ts": "2026-12-17T02:38:15.381665+00:00"
+  },
+  {
+   "tok": [
+    "2026",
+    "75",
+    "also",
+    "but",
+    "ecb",
+    "hike",
+    "last",
+    "lift",
+    "rates",
+    "set",
+    "third"
+   ],
+   "ts": "2026-12-17T02:38:15.381665+00:00"
   }
  ]
 }
