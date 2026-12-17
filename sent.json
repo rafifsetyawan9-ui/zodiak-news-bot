@@ -6,7 +6,7 @@
   "2026-12-15": 2,
   "2026-12-16": 6,
   "2026-12-17": 9,
-  "2026-12-18": 3
+  "2026-12-18": 6
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -46,7 +46,9 @@
  },
  "links": {
   "https://investinglive.com/central-banks/ecb-set-to-lift-rates-to-2-75-but-is-the-third-hike-of-2026-also-the-last/": "2026-12-17T02:38:15.381665+00:00",
+  "https://investinglive.com/central-banks/economic-calendar-in-asia-december-18-2026-bank-of-japan-rate-hike-expected/": "2026-12-17T23:20:37.068753+00:00",
   "https://investinglive.com/central-banks/the-central-bank-bonanza-rolls-on-with-boe-ecb-and-boj-up-next-this-week/": "2026-12-15T07:57:47.598554+00:00",
+  "https://investinglive.com/central-banks/ubs-sees-two-more-fed-hikes-but-says-10-year-treasury-yield-has-probably-peaked/": "2026-12-17T23:20:37.068753+00:00",
   "https://investinglive.com/commodities/gold-may-have-a-renewed-source-of-support-fear-that-ai-could-break-encryption/": "2026-12-17T02:38:15.381665+00:00",
   "https://investinglive.com/commodities/state-street-sees-central-banks-buying-876-tonnes-of-gold-in-2027-as-dollar-share-slips/": "2026-12-16T03:29:10.011050+00:00",
   "https://investinglive.com/news/australia-set-for-slower-growth-into-2027-as-westpac-leading-index-stays-below-trend/": "2026-12-16T03:29:10.011050+00:00",
@@ -54,6 +56,7 @@
   "https://investinglive.com/news/japan-flash-pmi-rises-to-four-month-high-of-53-0-but-confidence-is-weakest-since-2020/": "2026-12-16T03:29:10.011050+00:00",
   "https://investinglive.com/news/what-are-the-main-events-for-today-109/": "2026-12-17T08:52:21.049830+00:00",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbXhhZmhnVC1qNkU2M1dORW5sYkNINjI2dnVGV0RhQUxaaHZpei13R21lMzZOUU53dE51dTBPV2pEZWdKMkxKSGFKZkZPQzFNMzBxb2huSHZmS01zRGdZWk9wb2ZsMG9TMUxJZHZNTW83RlFTLWF3dTVHMXdSZnRJTEZSRTU0YUd3TDlCWmwwWGpqN3cyQmRtSXZqbDl3Tm9xaWlFaHl5dWxyMWlnNnY1V0tVS2xmRHRf?oc=5": "2026-12-16T14:45:16.541928+00:00",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdmFiTDc3VjVTSEtoTHIzSWFTM29GeGZpUkV6dEt1SEVhU2NPUXR5aUxLTnljd2JBbV9YZUZGS01IdC1TZEFzSVVDeGtKQVh3dFBudk5ValBmYkhOYzBlVVJyUVd2b0cySXY1TzJ3RV9laTBjWE1aZlV5RzhPMUdsUkNVcjFya2xINk93dlM4UFVweHVHNlphSjBKQmR4MkJKYy1maUhTQjltM0ZOSm13aERFenNKdmNYMVFfV3pR?oc=5": "2026-12-17T23:20:37.068753+00:00",
   "https://www.fxempire.com/forecasts/article/gold-price-outlook-rallies-not-trusted-as-real-yields-stay-high-1652880": "2026-12-16T14:45:16.541928+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-as-boe-leaves-interest-rate-unchanged-1653302": "2026-12-17T19:57:45.252567+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-rba-reveals-36-tonne-sale-can-gold-hold-3652-72-1652363": "2026-12-15T07:57:47.598554+00:00",
@@ -391,6 +394,61 @@
     "wti"
    ],
    "ts": "2026-12-17T19:57:45.252567+00:00"
+  },
+  {
+   "tok": [
+    "despite",
+    "dollar",
+    "eases",
+    "elevated",
+    "gold",
+    "kitco",
+    "pm",
+    "rebound",
+    "report",
+    "silver",
+    "street",
+    "surges",
+    "treasury",
+    "wall",
+    "yields"
+   ],
+   "ts": "2026-12-17T23:20:37.068753+00:00"
+  },
+  {
+   "tok": [
+    "10",
+    "but",
+    "fed",
+    "has",
+    "hikes",
+    "more",
+    "peaked",
+    "probably",
+    "sees",
+    "treasury",
+    "two",
+    "ubs",
+    "year",
+    "yield"
+   ],
+   "ts": "2026-12-17T23:20:37.068753+00:00"
+  },
+  {
+   "tok": [
+    "18",
+    "2026",
+    "asia",
+    "bank",
+    "calendar",
+    "december",
+    "economic",
+    "expected",
+    "hike",
+    "japan",
+    "rate"
+   ],
+   "ts": "2026-12-17T23:20:37.068753+00:00"
   }
  ]
 }
