@@ -6,7 +6,7 @@
   "2026-12-15": 2,
   "2026-12-16": 6,
   "2026-12-17": 9,
-  "2026-12-18": 6
+  "2026-12-18": 9
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -46,9 +46,10 @@
   "https://www.investing.com/news/forex-news/sterling-today-pound-slips-ahead-of-boe-decision-as-dollar-slide-pauses-5003115": 1
  },
  "links": {
+  "https://investinglive.com/central-banks/boj-governor-ueda-sticks-to-the-familiar-script-as-focus-turns-to-upcoming-wage-talks/": "2026-12-18T08:46:01.774675+00:00",
   "https://investinglive.com/central-banks/ecb-set-to-lift-rates-to-2-75-but-is-the-third-hike-of-2026-also-the-last/": "2026-12-17T02:38:15.381665+00:00",
   "https://investinglive.com/central-banks/economic-calendar-in-asia-december-18-2026-bank-of-japan-rate-hike-expected/": "2026-12-17T23:20:37.068753+00:00",
-  "https://investinglive.com/central-banks/the-central-bank-bonanza-rolls-on-with-boe-ecb-and-boj-up-next-this-week/": "2026-12-15T07:57:47.598554+00:00",
+  "https://investinglive.com/central-banks/here-s-why-the-boj-might-not-have-the-luxury-of-patience-on-rate-hikes-next-year/": "2026-12-18T08:46:01.774675+00:00",
   "https://investinglive.com/central-banks/ubs-sees-two-more-fed-hikes-but-says-10-year-treasury-yield-has-probably-peaked/": "2026-12-17T23:20:37.068753+00:00",
   "https://investinglive.com/commodities/gold-may-have-a-renewed-source-of-support-fear-that-ai-could-break-encryption/": "2026-12-17T02:38:15.381665+00:00",
   "https://investinglive.com/commodities/state-street-sees-central-banks-buying-876-tonnes-of-gold-in-2027-as-dollar-share-slips/": "2026-12-16T03:29:10.011050+00:00",
@@ -60,55 +61,19 @@
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdmFiTDc3VjVTSEtoTHIzSWFTM29GeGZpUkV6dEt1SEVhU2NPUXR5aUxLTnljd2JBbV9YZUZGS01IdC1TZEFzSVVDeGtKQVh3dFBudk5ValBmYkhOYzBlVVJyUVd2b0cySXY1TzJ3RV9laTBjWE1aZlV5RzhPMUdsUkNVcjFya2xINk93dlM4UFVweHVHNlphSjBKQmR4MkJKYy1maUhTQjltM0ZOSm13aERFenNKdmNYMVFfV3pR?oc=5": "2026-12-17T23:20:37.068753+00:00",
   "https://www.fxempire.com/forecasts/article/gold-price-outlook-rallies-not-trusted-as-real-yields-stay-high-1652880": "2026-12-16T14:45:16.541928+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-as-boe-leaves-interest-rate-unchanged-1653302": "2026-12-17T19:57:45.252567+00:00",
-  "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-rba-reveals-36-tonne-sale-can-gold-hold-3652-72-1652363": "2026-12-15T07:57:47.598554+00:00",
   "https://www.fxempire.com/forecasts/article/natural-gas-wti-oil-brent-oil-forecasts-oil-soars-as-iran-attacks-another-vessel-in-hormuz-1653308": "2026-12-17T19:57:45.252567+00:00",
   "https://www.fxempire.com/forecasts/article/santa-rally-in-doubt-boe-ecb-take-centre-stage-1653097": "2026-12-17T08:52:21.049830+00:00",
+  "https://www.fxempire.com/forecasts/article/sp-500-and-nasdaq-100-rally-fades-as-central-banks-diverge-on-policy-1653431": "2026-12-18T08:46:01.774675+00:00",
   "https://www.fxempire.com/forecasts/article/u-s-dollar-retreats-as-traders-focus-on-boe-ecb-decisions-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1653284": "2026-12-17T19:57:45.252567+00:00",
   "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-holds-106-38-as-eur-usd-gbp-usd-wait-on-ecb-and-boe-1653087": "2026-12-17T08:52:21.049830+00:00",
   "https://www.fxempire.com/forecasts/article/xrp-price-prediction-xrp-aims-for-new-low-as-selling-pressure-ramps-up-at-0-76-1652870": "2026-12-16T14:45:16.541928+00:00",
   "https://www.fxempire.com/forecasts/article/xrp-price-prediction-xrp-could-recover-to-80-cents-before-the-downtrend-resumes-1653224": "2026-12-17T19:57:45.252567+00:00",
   "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443": "2026-12-17T02:38:15.381665+00:00",
   "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837": "2026-12-16T22:23:03.243499+00:00",
-  "https://www.investing.com/news/commodities-news/gold-rises-as-lower-oil-prices-ease-inflation-concerns-dollar-caps-gains-5086373": "2026-12-15T07:57:47.598554+00:00",
   "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908": "2026-12-16T22:23:03.243499+00:00"
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "bank",
-    "boe",
-    "boj",
-    "bonanza",
-    "central",
-    "ecb",
-    "next",
-    "rolls",
-    "this",
-    "up",
-    "week"
-   ],
-   "ts": "2026-12-15T07:57:47.598554+00:00"
-  },
-  {
-   "tok": [
-    "36",
-    "652",
-    "72",
-    "can",
-    "forecast",
-    "gold",
-    "hold",
-    "price",
-    "rba",
-    "reveals",
-    "sale",
-    "silver",
-    "tonne",
-    "xauusd"
-   ],
-   "ts": "2026-12-15T07:57:47.598554+00:00"
-  },
   {
    "tok": [
     "2027",
@@ -450,6 +415,53 @@
     "rate"
    ],
    "ts": "2026-12-17T23:20:37.068753+00:00"
+  },
+  {
+   "tok": [
+    "100",
+    "500",
+    "banks",
+    "central",
+    "diverge",
+    "fades",
+    "nasdaq",
+    "policy",
+    "rally"
+   ],
+   "ts": "2026-12-18T08:46:01.774675+00:00"
+  },
+  {
+   "tok": [
+    "boj",
+    "familiar",
+    "focus",
+    "governor",
+    "script",
+    "sticks",
+    "talks",
+    "turns",
+    "ueda",
+    "upcoming",
+    "wage"
+   ],
+   "ts": "2026-12-18T08:46:01.774675+00:00"
+  },
+  {
+   "tok": [
+    "boj",
+    "have",
+    "here",
+    "hikes",
+    "luxury",
+    "might",
+    "next",
+    "not",
+    "patience",
+    "rate",
+    "why",
+    "year"
+   ],
+   "ts": "2026-12-18T08:46:01.774675+00:00"
   }
  ]
 }
