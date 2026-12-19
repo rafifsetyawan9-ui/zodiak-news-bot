@@ -6,7 +6,7 @@
   "2026-12-16": 6,
   "2026-12-17": 9,
   "2026-12-18": 10,
-  "2026-12-19": 4
+  "2026-12-19": 5
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -66,6 +66,7 @@
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-retreats-as-dollar-rebounds-1653671": "2026-12-18T20:01:34.834255+00:00",
   "https://www.fxempire.com/forecasts/article/natural-gas-wti-oil-brent-oil-forecasts-oil-soars-as-iran-attacks-another-vessel-in-hormuz-1653308": "2026-12-17T19:57:45.252567+00:00",
   "https://www.fxempire.com/forecasts/article/santa-rally-in-doubt-boe-ecb-take-centre-stage-1653097": "2026-12-17T08:52:21.049830+00:00",
+  "https://www.fxempire.com/forecasts/article/silver-xag-forecast-can-silver-recover-with-dollar-near-21-month-high-1653756": "2026-12-19T14:37:50.323087+00:00",
   "https://www.fxempire.com/forecasts/article/sp-500-and-nasdaq-100-rally-fades-as-central-banks-diverge-on-policy-1653431": "2026-12-18T08:46:01.774675+00:00",
   "https://www.fxempire.com/forecasts/article/u-s-dollar-retreats-as-traders-focus-on-boe-ecb-decisions-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1653284": "2026-12-17T19:57:45.252567+00:00",
   "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-holds-106-38-as-eur-usd-gbp-usd-wait-on-ecb-and-boe-1653087": "2026-12-17T08:52:21.049830+00:00",
@@ -490,6 +491,21 @@
     "xau"
    ],
    "ts": "2026-12-18T23:39:20.315780+00:00"
+  },
+  {
+   "tok": [
+    "21",
+    "can",
+    "dollar",
+    "forecast",
+    "high",
+    "month",
+    "near",
+    "recover",
+    "silver",
+    "xag"
+   ],
+   "ts": "2026-12-19T14:37:50.323087+00:00"
   }
  ]
 }
