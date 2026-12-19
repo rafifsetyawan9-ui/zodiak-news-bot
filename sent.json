@@ -1,6 +1,5 @@
 {
  "daily": {
-  "2026-12-13": 1,
   "2026-12-14": 5,
   "2026-12-15": 2,
   "2026-12-16": 6,
@@ -57,10 +56,8 @@
   "https://investinglive.com/news/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/": "2026-12-16T22:23:03.243499+00:00",
   "https://investinglive.com/news/what-are-the-main-events-for-today-109/": "2026-12-17T08:52:21.049830+00:00",
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeTVOVXhwbklPYmt4akg4eE15Q0R3bGk4amJyNVRibkJsVHExLXhwbWloRTk5aDBuVEEySldKb09Ya0s5aWQxcFo3VWNWN0RiMGttOS0zcEwza0VpN05FS0JSNXhrbHV0ay1zemU1cXRvVVpUMFd0NlhJVnhSbFN2eC1RS0loQTdHQWFlMDVGSnFtUkRRVmt0aFQ4VU1tSzhNblp3ekQ3bzhocE8zSXh3MlA5R2dkUzA?oc=5": "2026-12-18T23:39:20.315780+00:00",
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbXhhZmhnVC1qNkU2M1dORW5sYkNINjI2dnVGV0RhQUxaaHZpei13R21lMzZOUU53dE51dTBPV2pEZWdKMkxKSGFKZkZPQzFNMzBxb2huSHZmS01zRGdZWk9wb2ZsMG9TMUxJZHZNTW83RlFTLWF3dTVHMXdSZnRJTEZSRTU0YUd3TDlCWmwwWGpqN3cyQmRtSXZqbDl3Tm9xaWlFaHl5dWxyMWlnNnY1V0tVS2xmRHRf?oc=5": "2026-12-16T14:45:16.541928+00:00",
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdmFiTDc3VjVTSEtoTHIzSWFTM29GeGZpUkV6dEt1SEVhU2NPUXR5aUxLTnljd2JBbV9YZUZGS01IdC1TZEFzSVVDeGtKQVh3dFBudk5ValBmYkhOYzBlVVJyUVd2b0cySXY1TzJ3RV9laTBjWE1aZlV5RzhPMUdsUkNVcjFya2xINk93dlM4UFVweHVHNlphSjBKQmR4MkJKYy1maUhTQjltM0ZOSm13aERFenNKdmNYMVFfV3pR?oc=5": "2026-12-17T23:20:37.068753+00:00",
   "https://www.fxempire.com/forecasts/article/gold-news-fed-rate-hike-outlook-and-strong-dollar-pressure-gold-prices-1653486": "2026-12-18T15:30:26.652286+00:00",
-  "https://www.fxempire.com/forecasts/article/gold-price-outlook-rallies-not-trusted-as-real-yields-stay-high-1652880": "2026-12-16T14:45:16.541928+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-support-holds-as-bullish-reversal-signals-emerge-1653728": "2026-12-18T23:39:20.315780+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-as-boe-leaves-interest-rate-unchanged-1653302": "2026-12-17T19:57:45.252567+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-retreats-as-dollar-rebounds-1653671": "2026-12-18T20:01:34.834255+00:00",
@@ -70,7 +67,6 @@
   "https://www.fxempire.com/forecasts/article/sp-500-and-nasdaq-100-rally-fades-as-central-banks-diverge-on-policy-1653431": "2026-12-18T08:46:01.774675+00:00",
   "https://www.fxempire.com/forecasts/article/u-s-dollar-retreats-as-traders-focus-on-boe-ecb-decisions-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1653284": "2026-12-17T19:57:45.252567+00:00",
   "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-holds-106-38-as-eur-usd-gbp-usd-wait-on-ecb-and-boe-1653087": "2026-12-17T08:52:21.049830+00:00",
-  "https://www.fxempire.com/forecasts/article/xrp-price-prediction-xrp-aims-for-new-low-as-selling-pressure-ramps-up-at-0-76-1652870": "2026-12-16T14:45:16.541928+00:00",
   "https://www.fxempire.com/forecasts/article/xrp-price-prediction-xrp-could-recover-to-80-cents-before-the-downtrend-resumes-1653224": "2026-12-17T19:57:45.252567+00:00",
   "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443": "2026-12-17T02:38:15.381665+00:00",
   "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025": "2026-12-18T23:39:20.315780+00:00",
@@ -79,52 +75,6 @@
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "dollar",
-    "falls",
-    "firm",
-    "focus",
-    "gold",
-    "inflation",
-    "interest",
-    "keeps",
-    "kitco",
-    "rates",
-    "sticky"
-   ],
-   "ts": "2026-12-16T14:45:16.541928+00:00"
-  },
-  {
-   "tok": [
-    "gold",
-    "high",
-    "not",
-    "outlook",
-    "price",
-    "rallies",
-    "real",
-    "stay",
-    "trusted",
-    "yields"
-   ],
-   "ts": "2026-12-16T14:45:16.541928+00:00"
-  },
-  {
-   "tok": [
-    "76",
-    "aims",
-    "low",
-    "prediction",
-    "pressure",
-    "price",
-    "ramps",
-    "selling",
-    "up",
-    "xrp"
-   ],
-   "ts": "2026-12-16T14:45:16.541928+00:00"
-  },
   {
    "tok": [
     "declines",
