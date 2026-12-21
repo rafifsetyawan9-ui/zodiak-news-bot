@@ -1,12 +1,12 @@
 {
  "daily": {
-  "2026-12-15": 2,
   "2026-12-16": 6,
   "2026-12-17": 9,
   "2026-12-18": 10,
   "2026-12-19": 5,
   "2026-12-20": 2,
-  "2026-12-21": 7
+  "2026-12-21": 7,
+  "2026-12-22": 2
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -49,89 +49,27 @@
   "https://www.investing.com/news/forex-news/sterling-today-pound-slips-ahead-of-boe-decision-as-dollar-slide-pauses-5003115": 1
  },
  "links": {
-  "https://investinglive.com/central-banks/boj-governor-ueda-sticks-to-the-familiar-script-as-focus-turns-to-upcoming-wage-talks/": "2026-12-18T08:46:01.774675+00:00",
-  "https://investinglive.com/central-banks/here-s-why-the-boj-might-not-have-the-luxury-of-patience-on-rate-hikes-next-year/": "2026-12-18T08:46:01.774675+00:00",
   "https://investinglive.com/commodities/ubs-says-buy-the-gold-dip-before-fed-tightening-peaks-in-early-2027/": "2026-12-21T01:51:58.577291+00:00",
   "https://investinglive.com/news/australian-credit-growth-hits-8-despite-five-rba-hikes-as-business-lending-surges/": "2026-12-21T01:51:58.577291+00:00",
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqalFQMEJZcTRGQUUtck45dzl5MEtzYmFhZURNVVU1NnFwcXZuNG9MQnhoenNBc28yV2RHU18wM3BuT3RpRnJPQ0FKbkNzMmlLbWxUUmduQjdPUFpGSkt3?oc=5": "2026-12-21T17:52:10.341756+00:00",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaElpdDJQNWxCNWZpUUlKYUhfaDV6UXNUbmhjSXZ4VGY5eE51Y0NMb3Z2alBlX2FWNFR2MWkxWW10bkFkdTdqQm44dm8yNURnQkpRTjJhRDV6U1d1MkpCakF0cEppWEQ4dkhwcFNFSHQ1bWl2OWZQazdibW5hOGVhRmpJMUhDVnlPU2pva0xvZDJ2amhfMlBGRWcxT2VVckZieGxmZkhsU3psWVRnNjQxLUc5VQ?oc=5": "2026-12-21T17:52:10.341756+00:00",
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeTVOVXhwbklPYmt4akg4eE15Q0R3bGk4amJyNVRibkJsVHExLXhwbWloRTk5aDBuVEEySldKb09Ya0s5aWQxcFo3VWNWN0RiMGttOS0zcEwza0VpN05FS0JSNXhrbHV0ay1zemU1cXRvVVpUMFd0NlhJVnhSbFN2eC1RS0loQTdHQWFlMDVGSnFtUkRRVmt0aFQ4VU1tSzhNblp3ekQ3bzhocE8zSXh3MlA5R2dkUzA?oc=5": "2026-12-18T23:39:20.315780+00:00",
   "https://www.fxempire.com/forecasts/article/asia-catches-a-bid-and-shrugs-off-possible-chip-curb-1653898": "2026-12-21T08:09:36.735864+00:00",
-  "https://www.fxempire.com/forecasts/article/gold-news-fed-rate-hike-outlook-and-strong-dollar-pressure-gold-prices-1653486": "2026-12-18T15:30:26.652286+00:00",
   "https://www.fxempire.com/forecasts/article/gold-price-forecast-strong-dollar-raises-risk-of-another-selloff-1653833": "2026-12-20T19:50:07.175947+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-support-holds-as-bullish-reversal-signals-emerge-1653728": "2026-12-18T23:39:20.315780+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-retreats-as-dollar-rebounds-1653671": "2026-12-18T20:01:34.834255+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-state-street-cuts-odds-can-gold-clear-3671-32-1653877": "2026-12-21T08:09:36.735864+00:00",
+  "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-alphabet-gains-4-but-nasdaq-composite-falls-1654043": "2026-12-21T17:52:10.341756+00:00",
   "https://www.fxempire.com/forecasts/article/rba-interest-rate-forecast-inflation-could-delay-cuts-as-growth-slows-1653785": "2026-12-20T15:58:59.669978+00:00",
   "https://www.fxempire.com/forecasts/article/silver-xag-forecast-can-silver-recover-with-dollar-near-21-month-high-1653756": "2026-12-19T14:37:50.323087+00:00",
-  "https://www.fxempire.com/forecasts/article/sp-500-and-nasdaq-100-rally-fades-as-central-banks-diverge-on-policy-1653431": "2026-12-18T08:46:01.774675+00:00",
   "https://www.fxempire.com/forecasts/article/the-week-ahead-pce-inflation-test-follows-stock-market-rebound-1653770": "2026-12-20T10:59:30.556464+00:00",
   "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-holds-106-25-as-ecb-spars-eur-usd-and-gbp-usd-stall-1653887": "2026-12-21T08:09:36.735864+00:00",
+  "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-usd-cad-palladium-and-dax-1654054": "2026-12-21T17:52:10.341756+00:00",
   "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375": "2026-12-21T01:51:58.577291+00:00",
   "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025": "2026-12-18T23:39:20.315780+00:00"
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "100",
-    "500",
-    "banks",
-    "central",
-    "diverge",
-    "fades",
-    "nasdaq",
-    "policy",
-    "rally"
-   ],
-   "ts": "2026-12-18T08:46:01.774675+00:00"
-  },
-  {
-   "tok": [
-    "boj",
-    "familiar",
-    "focus",
-    "governor",
-    "script",
-    "sticks",
-    "talks",
-    "turns",
-    "ueda",
-    "upcoming",
-    "wage"
-   ],
-   "ts": "2026-12-18T08:46:01.774675+00:00"
-  },
-  {
-   "tok": [
-    "boj",
-    "have",
-    "here",
-    "hikes",
-    "luxury",
-    "might",
-    "next",
-    "not",
-    "patience",
-    "rate",
-    "why",
-    "year"
-   ],
-   "ts": "2026-12-18T08:46:01.774675+00:00"
-  },
-  {
-   "tok": [
-    "dollar",
-    "fed",
-    "gold",
-    "hike",
-    "news",
-    "outlook",
-    "pressure",
-    "prices",
-    "rate",
-    "strong"
-   ],
-   "ts": "2026-12-18T15:30:26.652286+00:00"
-  },
   {
    "tok": [
     "dollar",
@@ -346,6 +284,33 @@
     "xauusd"
    ],
    "ts": "2026-12-21T08:09:36.735864+00:00"
+  },
+  {
+   "tok": [
+    "100",
+    "alphabet",
+    "but",
+    "composite",
+    "falls",
+    "gains",
+    "nasdaq",
+    "p500"
+   ],
+   "ts": "2026-12-21T17:52:10.341756+00:00"
+  },
+  {
+   "tok": [
+    "am",
+    "cad",
+    "dax",
+    "eur",
+    "palladium",
+    "today",
+    "usd",
+    "watching",
+    "what"
+   ],
+   "ts": "2026-12-21T17:52:10.341756+00:00"
   }
  ]
 }
