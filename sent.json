@@ -6,7 +6,7 @@
   "2026-12-18": 10,
   "2026-12-19": 5,
   "2026-12-20": 2,
-  "2026-12-21": 1
+  "2026-12-21": 4
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -50,11 +50,10 @@
  },
  "links": {
   "https://investinglive.com/central-banks/boj-governor-ueda-sticks-to-the-familiar-script-as-focus-turns-to-upcoming-wage-talks/": "2026-12-18T08:46:01.774675+00:00",
-  "https://investinglive.com/central-banks/economic-calendar-in-asia-december-18-2026-bank-of-japan-rate-hike-expected/": "2026-12-17T23:20:37.068753+00:00",
   "https://investinglive.com/central-banks/here-s-why-the-boj-might-not-have-the-luxury-of-patience-on-rate-hikes-next-year/": "2026-12-18T08:46:01.774675+00:00",
-  "https://investinglive.com/central-banks/ubs-sees-two-more-fed-hikes-but-says-10-year-treasury-yield-has-probably-peaked/": "2026-12-17T23:20:37.068753+00:00",
+  "https://investinglive.com/commodities/ubs-says-buy-the-gold-dip-before-fed-tightening-peaks-in-early-2027/": "2026-12-21T01:51:58.577291+00:00",
+  "https://investinglive.com/news/australian-credit-growth-hits-8-despite-five-rba-hikes-as-business-lending-surges/": "2026-12-21T01:51:58.577291+00:00",
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeTVOVXhwbklPYmt4akg4eE15Q0R3bGk4amJyNVRibkJsVHExLXhwbWloRTk5aDBuVEEySldKb09Ya0s5aWQxcFo3VWNWN0RiMGttOS0zcEwza0VpN05FS0JSNXhrbHV0ay1zemU1cXRvVVpUMFd0NlhJVnhSbFN2eC1RS0loQTdHQWFlMDVGSnFtUkRRVmt0aFQ4VU1tSzhNblp3ekQ3bzhocE8zSXh3MlA5R2dkUzA?oc=5": "2026-12-18T23:39:20.315780+00:00",
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdmFiTDc3VjVTSEtoTHIzSWFTM29GeGZpUkV6dEt1SEVhU2NPUXR5aUxLTnljd2JBbV9YZUZGS01IdC1TZEFzSVVDeGtKQVh3dFBudk5ValBmYkhOYzBlVVJyUVd2b0cySXY1TzJ3RV9laTBjWE1aZlV5RzhPMUdsUkNVcjFya2xINk93dlM4UFVweHVHNlphSjBKQmR4MkJKYy1maUhTQjltM0ZOSm13aERFenNKdmNYMVFfV3pR?oc=5": "2026-12-17T23:20:37.068753+00:00",
   "https://www.fxempire.com/forecasts/article/gold-news-fed-rate-hike-outlook-and-strong-dollar-pressure-gold-prices-1653486": "2026-12-18T15:30:26.652286+00:00",
   "https://www.fxempire.com/forecasts/article/gold-price-forecast-strong-dollar-raises-risk-of-another-selloff-1653833": "2026-12-20T19:50:07.175947+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-support-holds-as-bullish-reversal-signals-emerge-1653728": "2026-12-18T23:39:20.315780+00:00",
@@ -63,65 +62,11 @@
   "https://www.fxempire.com/forecasts/article/silver-xag-forecast-can-silver-recover-with-dollar-near-21-month-high-1653756": "2026-12-19T14:37:50.323087+00:00",
   "https://www.fxempire.com/forecasts/article/sp-500-and-nasdaq-100-rally-fades-as-central-banks-diverge-on-policy-1653431": "2026-12-18T08:46:01.774675+00:00",
   "https://www.fxempire.com/forecasts/article/the-week-ahead-pce-inflation-test-follows-stock-market-rebound-1653770": "2026-12-20T10:59:30.556464+00:00",
+  "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375": "2026-12-21T01:51:58.577291+00:00",
   "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025": "2026-12-18T23:39:20.315780+00:00"
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "despite",
-    "dollar",
-    "eases",
-    "elevated",
-    "gold",
-    "kitco",
-    "pm",
-    "rebound",
-    "report",
-    "silver",
-    "street",
-    "surges",
-    "treasury",
-    "wall",
-    "yields"
-   ],
-   "ts": "2026-12-17T23:20:37.068753+00:00"
-  },
-  {
-   "tok": [
-    "10",
-    "but",
-    "fed",
-    "has",
-    "hikes",
-    "more",
-    "peaked",
-    "probably",
-    "sees",
-    "treasury",
-    "two",
-    "ubs",
-    "year",
-    "yield"
-   ],
-   "ts": "2026-12-17T23:20:37.068753+00:00"
-  },
-  {
-   "tok": [
-    "18",
-    "2026",
-    "asia",
-    "bank",
-    "calendar",
-    "december",
-    "economic",
-    "expected",
-    "hike",
-    "japan",
-    "rate"
-   ],
-   "ts": "2026-12-17T23:20:37.068753+00:00"
-  },
   {
    "tok": [
     "100",
@@ -302,6 +247,52 @@
     "strong"
    ],
    "ts": "2026-12-20T19:50:07.175947+00:00"
+  },
+  {
+   "tok": [
+    "australian",
+    "business",
+    "credit",
+    "despite",
+    "five",
+    "growth",
+    "hikes",
+    "hits",
+    "lending",
+    "rba",
+    "surges"
+   ],
+   "ts": "2026-12-21T01:51:58.577291+00:00"
+  },
+  {
+   "tok": [
+    "2027",
+    "before",
+    "buy",
+    "dip",
+    "early",
+    "fed",
+    "gold",
+    "peaks",
+    "tightening",
+    "ubs"
+   ],
+   "ts": "2026-12-21T01:51:58.577291+00:00"
+  },
+  {
+   "tok": [
+    "assess",
+    "await",
+    "data",
+    "dollar",
+    "edges",
+    "gold",
+    "higher",
+    "inflation",
+    "strength",
+    "traders"
+   ],
+   "ts": "2026-12-21T01:51:58.577291+00:00"
   }
  ]
 }
