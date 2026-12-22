@@ -6,7 +6,7 @@
   "2026-12-19": 5,
   "2026-12-20": 2,
   "2026-12-21": 7,
-  "2026-12-22": 5
+  "2026-12-22": 6
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -44,6 +44,7 @@
   "https://www.investing.com/news/commodities-news/gold-falls-below-3900-as-december-fed-hike-bets-build-warsh-in-focus-5028296": 1,
   "https://www.investing.com/news/commodities-news/gold-holds-near-4130-as-oil-retreat-eases-inflation-concerns-5013846": 1,
   "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025": 1,
+  "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265": 1,
   "https://www.investing.com/news/commodities-news/oil-falls-for-a-fourth-day-on-expectations-for-lower-risk-of-iran-war-escalation-5002042": 1,
   "https://www.investing.com/news/commodities-news/oil-prices-fall-amid-equity-selloff-though-iran-war-attacks-limit-losses-5044242": 1,
   "https://www.investing.com/news/forex-news/global-bond-rally-eases-as-sticky-pce-locks-in-december-fed-hike-5052104": 1,
@@ -63,6 +64,7 @@
   "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-alphabet-gains-4-but-nasdaq-composite-falls-1654043": "2026-12-21T17:52:10.341756+00:00",
   "https://www.fxempire.com/forecasts/article/rba-interest-rate-forecast-inflation-could-delay-cuts-as-growth-slows-1653785": "2026-12-20T15:58:59.669978+00:00",
   "https://www.fxempire.com/forecasts/article/silver-xag-forecast-can-silver-recover-with-dollar-near-21-month-high-1653756": "2026-12-19T14:37:50.323087+00:00",
+  "https://www.fxempire.com/forecasts/article/silver-xag-forecast-dollar-holds-near-21-month-high-as-silver-breaks-41-36-1654139": "2026-12-22T12:37:46.279296+00:00",
   "https://www.fxempire.com/forecasts/article/the-week-ahead-pce-inflation-test-follows-stock-market-rebound-1653770": "2026-12-20T10:59:30.556464+00:00",
   "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-holds-106-25-as-ecb-spars-eur-usd-and-gbp-usd-stall-1653887": "2026-12-21T08:09:36.735864+00:00",
   "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-usd-cad-palladium-and-dax-1654054": "2026-12-21T17:52:10.341756+00:00",
@@ -302,6 +304,23 @@
     "yields"
    ],
    "ts": "2026-12-21T23:55:53.425154+00:00"
+  },
+  {
+   "tok": [
+    "21",
+    "36",
+    "41",
+    "breaks",
+    "dollar",
+    "forecast",
+    "high",
+    "holds",
+    "month",
+    "near",
+    "silver",
+    "xag"
+   ],
+   "ts": "2026-12-22T12:37:46.279296+00:00"
   }
  ]
 }
