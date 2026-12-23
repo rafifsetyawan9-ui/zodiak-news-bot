@@ -1,6 +1,5 @@
 {
  "daily": {
-  "2026-12-17": 9,
   "2026-12-18": 10,
   "2026-12-19": 5,
   "2026-12-20": 2,
@@ -26,6 +25,7 @@
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWUpDRWNWQmNETVJrQXMxTlE5YWtIN1BsM01mQXcwRmdaMFBLckxRblViNHJHeEVtVkcxU0JuU1k0TEg0dTV5X25fbXBGZ2ptcXJsVEJFN2ZSbHIwVnh5ZG1zZXFhWnp0RHZZa29majhzYzc1ZzhaVmVueGJhTnFiSDA5Q3pPUHdGcFVTcmpfUDEzYzRRaW5DUG9oUWRQVjdGMEtMVnFkejYtVjdHODRxTm8zUExBUFk?oc=5": 1,
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNXFiWE5sMHpSWTZBdVpnb0F4X3IyQTlKS2V2bzl5anpxTTJxYjFCeEFlM3hFeldYd3RHNFVfaHJ6WXpUeFFraVdYaklEYVlMajlHWF92WGEtMUpkYWpnYzRqdUJEOWRGRUotdlpkVmhUdGl0eS11MmMwcENSWVN5WTU4U1J5Z3g4WDkydmpuYjBqc2F2eGx1eFlXcHV6WTBWOVdpVGxkQk53a0c1SE13N1EwMUQ3WnRPc20w?oc=5": 3,
   "https://www.fxempire.com/forecasts/article/gold-faces-pressure-as-real-yields-climb-after-october-cpi-report-1644236": 1,
+  "https://www.fxempire.com/forecasts/article/gold-news-spot-gold-tests-tuesdays-low-as-hot-pce-keeps-rate-hike-bets-firm-1654817": 1,
   "https://www.fxempire.com/forecasts/article/gold-price-forecast-gold-price-forecast-hawkish-fed-signals-keep-rallies-vulnerable-1644877": 1,
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-dives-3-as-u-s-cpi-data-supports-fed-hike-1643684": 1,
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-drops-below-3500-on-strong-u-s-gdp-data-1647314": 1,
@@ -70,7 +70,6 @@
   "https://www.fxempire.com/forecasts/article/gold-price-forecast-strong-dollar-raises-risk-of-another-selloff-1653833": "2026-12-20T19:50:07.175947+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-state-street-cuts-odds-can-gold-clear-3671-32-1653877": "2026-12-21T08:09:36.735864+00:00",
   "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-alphabet-gains-4-but-nasdaq-composite-falls-1654043": "2026-12-21T17:52:10.341756+00:00",
-  "https://www.fxempire.com/forecasts/article/rba-interest-rate-forecast-inflation-could-delay-cuts-as-growth-slows-1653785": "2026-12-20T15:58:59.669978+00:00",
   "https://www.fxempire.com/forecasts/article/silver-xag-forecast-dollar-holds-near-21-month-high-as-silver-breaks-41-36-1654139": "2026-12-22T12:37:46.279296+00:00",
   "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-holds-106-25-as-ecb-spars-eur-usd-and-gbp-usd-stall-1653887": "2026-12-21T08:09:36.735864+00:00",
   "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-usd-cad-palladium-and-dax-1654054": "2026-12-21T17:52:10.341756+00:00",
@@ -80,21 +79,6 @@
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "could",
-    "cuts",
-    "delay",
-    "forecast",
-    "growth",
-    "inflation",
-    "interest",
-    "rate",
-    "rba",
-    "slows"
-   ],
-   "ts": "2026-12-20T15:58:59.669978+00:00"
-  },
   {
    "tok": [
     "another",
