@@ -6,7 +6,7 @@
   "2026-12-21": 7,
   "2026-12-22": 6,
   "2026-12-23": 9,
-  "2026-12-24": 3
+  "2026-12-24": 4
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -56,9 +56,8 @@
   "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/": "2026-12-23T23:22:36.466254+00:00",
   "https://investinglive.com/central-banks/fed-has-room-for-two-rate-hikes-in-2027-goldman-sachs-asset-management-says/": "2026-12-21T23:55:53.425154+00:00",
   "https://investinglive.com/central-banks/fed-seen-hiking-in-january-but-big-banks-are-125bp-apart-on-where-rates-end-2027/": "2026-12-23T23:22:36.466254+00:00",
+  "https://investinglive.com/central-banks/two-tokyo-cpi-numbers-to-watch-on-christmas-day-and-why-the-smaller-one-matters-more/": "2026-12-24T03:32:56.979086+00:00",
   "https://investinglive.com/commodities/gold-forecast-to-average-4-500-by-late-2027-as-ing-bets-on-a-fed-turn/": "2026-12-21T23:55:53.425154+00:00",
-  "https://investinglive.com/commodities/ubs-says-buy-the-gold-dip-before-fed-tightening-peaks-in-early-2027/": "2026-12-21T01:51:58.577291+00:00",
-  "https://investinglive.com/news/australian-credit-growth-hits-8-despite-five-rba-hikes-as-business-lending-surges/": "2026-12-21T01:51:58.577291+00:00",
   "https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/": "2026-12-22T23:57:16.692185+00:00",
   "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/": "2026-12-23T23:22:36.466254+00:00",
   "https://investinglive.com/stocks/us-pce-preview-0-2-or-0-3-banks-core-inflation-forecasts-sit-on-a-knife-edge/": "2026-12-23T04:44:20.073353+00:00",
@@ -76,58 +75,11 @@
   "https://www.fxempire.com/forecasts/article/silver-xag-forecast-dollar-holds-near-21-month-high-as-silver-breaks-41-36-1654139": "2026-12-22T12:37:46.279296+00:00",
   "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-holds-106-25-as-ecb-spars-eur-usd-and-gbp-usd-stall-1653887": "2026-12-21T08:09:36.735864+00:00",
   "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-usd-cad-palladium-and-dax-1654054": "2026-12-21T17:52:10.341756+00:00",
-  "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375": "2026-12-21T01:51:58.577291+00:00",
   "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887": "2026-12-23T04:44:20.073353+00:00",
   "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-dollar-firms-before-us-inflation-data-5102060": "2026-12-23T11:51:21.080400+00:00"
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "australian",
-    "business",
-    "credit",
-    "despite",
-    "five",
-    "growth",
-    "hikes",
-    "hits",
-    "lending",
-    "rba",
-    "surges"
-   ],
-   "ts": "2026-12-21T01:51:58.577291+00:00"
-  },
-  {
-   "tok": [
-    "2027",
-    "before",
-    "buy",
-    "dip",
-    "early",
-    "fed",
-    "gold",
-    "peaks",
-    "tightening",
-    "ubs"
-   ],
-   "ts": "2026-12-21T01:51:58.577291+00:00"
-  },
-  {
-   "tok": [
-    "assess",
-    "await",
-    "data",
-    "dollar",
-    "edges",
-    "gold",
-    "higher",
-    "inflation",
-    "strength",
-    "traders"
-   ],
-   "ts": "2026-12-21T01:51:58.577291+00:00"
-  },
   {
    "tok": [
     "106",
@@ -485,6 +437,23 @@
     "where"
    ],
    "ts": "2026-12-23T23:22:36.466254+00:00"
+  },
+  {
+   "tok": [
+    "christmas",
+    "cpi",
+    "day",
+    "matters",
+    "more",
+    "numbers",
+    "one",
+    "smaller",
+    "tokyo",
+    "two",
+    "watch",
+    "why"
+   ],
+   "ts": "2026-12-24T03:32:56.979086+00:00"
   }
  ]
 }
