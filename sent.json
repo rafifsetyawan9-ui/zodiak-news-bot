@@ -6,7 +6,7 @@
   "2026-12-21": 7,
   "2026-12-22": 6,
   "2026-12-23": 9,
-  "2026-12-24": 4
+  "2026-12-24": 5
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -53,6 +53,7 @@
  },
  "links": {
   "https://investinglive.com/central-banks/boj-minutes-preview-three-clues-on-how-soon-japan-s-next-rate-hike-could-come/": "2026-12-22T23:57:16.692185+00:00",
+  "https://investinglive.com/central-banks/ecb-policymaker-stournaras-signals-a-pause-in-february-markets-eye-a-mid-year-rate-hike/": "2026-12-24T10:55:05.530441+00:00",
   "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/": "2026-12-23T23:22:36.466254+00:00",
   "https://investinglive.com/central-banks/fed-has-room-for-two-rate-hikes-in-2027-goldman-sachs-asset-management-says/": "2026-12-21T23:55:53.425154+00:00",
   "https://investinglive.com/central-banks/fed-seen-hiking-in-january-but-big-banks-are-125bp-apart-on-where-rates-end-2027/": "2026-12-23T23:22:36.466254+00:00",
@@ -67,69 +68,17 @@
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaElpdDJQNWxCNWZpUUlKYUhfaDV6UXNUbmhjSXZ4VGY5eE51Y0NMb3Z2alBlX2FWNFR2MWkxWW10bkFkdTdqQm44dm8yNURnQkpRTjJhRDV6U1d1MkpCakF0cEppWEQ4dkhwcFNFSHQ1bWl2OWZQazdibW5hOGVhRmpJMUhDVnlPU2pva0xvZDJ2amhfMlBGRWcxT2VVckZieGxmZkhsU3psWVRnNjQxLUc5VQ?oc=5": "2026-12-21T17:52:10.341756+00:00",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGNJMlBlWDZwYjZlOWpNZTc3TFpMY3Fzbi1YS0dvbmZwWVBqWWZqUmExVmZJQzVkR05QMGRncGRtTXh5dHNFV2lhQnpnaGkyWWlmNXZsT3VFV0N1MDRvYkNaRU9rUXpvOHhSOFVSekF3SUZGcG0xVE55cGo1TjBIVnFtUUxEcmczbGFTOXFkNHVvUHFQS2RRVHBoaW5NQzR4RTBuREcyWkl1VFN3OHNrXzlVVUQxMDJWbVZZ?oc=5": "2026-12-22T23:57:16.692185+00:00",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOckFEM1BGTW9RT20tNTJBVFByQUJZbzRROWFDa2RRLUFMOWl4YlZHUjhibGJQdHhFZVlVaS1iUWZtb0xFUThfMU1CR1NmNmlxN2JOOFhlRXd4eENHZTZENzJaLUliSkZaVkZIekYwaVVfd3FIdTdVaWdsSGhlaFlrbGpjc1diNmY0VnhhMFpnRUFoeXQ1RFFuU1k2ZzFySjN2V0dPUjQtRUYwWUhiOTZPNWt1UmNlX1lOa3l3WQ?oc=5": "2026-12-21T23:55:53.425154+00:00",
-  "https://www.fxempire.com/forecasts/article/asia-catches-a-bid-and-shrugs-off-possible-chip-curb-1653898": "2026-12-21T08:09:36.735864+00:00",
   "https://www.fxempire.com/forecasts/article/gold-news-oil-driven-inflation-fears-keep-spot-gold-under-pressure-ahead-of-pce-1654393": "2026-12-22T19:37:54.867068+00:00",
   "https://www.fxempire.com/forecasts/article/gold-price-forecast-gold-struggles-as-dow-jones-nears-50000-1654580": "2026-12-23T11:51:21.080400+00:00",
-  "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-state-street-cuts-odds-can-gold-clear-3671-32-1653877": "2026-12-21T08:09:36.735864+00:00",
   "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-alphabet-gains-4-but-nasdaq-composite-falls-1654043": "2026-12-21T17:52:10.341756+00:00",
   "https://www.fxempire.com/forecasts/article/silver-xag-forecast-dollar-holds-near-21-month-high-as-silver-breaks-41-36-1654139": "2026-12-22T12:37:46.279296+00:00",
-  "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-holds-106-25-as-ecb-spars-eur-usd-and-gbp-usd-stall-1653887": "2026-12-21T08:09:36.735864+00:00",
   "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-eur-usd-usd-cad-palladium-and-dax-1654054": "2026-12-21T17:52:10.341756+00:00",
   "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887": "2026-12-23T04:44:20.073353+00:00",
+  "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658": "2026-12-24T10:55:05.530441+00:00",
   "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-dollar-firms-before-us-inflation-data-5102060": "2026-12-23T11:51:21.080400+00:00"
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "106",
-    "25",
-    "dollar",
-    "dxy",
-    "ecb",
-    "eur",
-    "forecast",
-    "gbp",
-    "holds",
-    "price",
-    "spars",
-    "stall",
-    "us",
-    "usd"
-   ],
-   "ts": "2026-12-21T08:09:36.735864+00:00"
-  },
-  {
-   "tok": [
-    "asia",
-    "bid",
-    "catches",
-    "chip",
-    "curb",
-    "off",
-    "possible",
-    "shrugs"
-   ],
-   "ts": "2026-12-21T08:09:36.735864+00:00"
-  },
-  {
-   "tok": [
-    "32",
-    "671",
-    "can",
-    "clear",
-    "cuts",
-    "forecast",
-    "gold",
-    "odds",
-    "price",
-    "silver",
-    "state",
-    "street",
-    "xauusd"
-   ],
-   "ts": "2026-12-21T08:09:36.735864+00:00"
-  },
   {
    "tok": [
     "100",
@@ -454,6 +403,23 @@
     "why"
    ],
    "ts": "2026-12-24T03:32:56.979086+00:00"
+  },
+  {
+   "tok": [
+    "ecb",
+    "eye",
+    "february",
+    "hike",
+    "markets",
+    "mid",
+    "pause",
+    "policymaker",
+    "rate",
+    "signals",
+    "stournaras",
+    "year"
+   ],
+   "ts": "2026-12-24T10:55:05.530441+00:00"
   }
  ]
 }
