@@ -1,6 +1,5 @@
 {
  "daily": {
-  "2026-12-19": 5,
   "2026-12-20": 2,
   "2026-12-21": 7,
   "2026-12-22": 6,
@@ -68,7 +67,6 @@
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZVJ3b3VVNWJoQ1lpdndwaWRlY2czUnhlNUt6VGhfdThfTDBwY0hpakg5MXAxM0l1NDNKN1p6bW9HbFBrVktFU0N4eExMaUVKaUxUWnBNQTEwU3FYb2R5c2N1WXV0WGd3OWhzbHg5ZTFWTzBQdWhGUkRnUHRPUHc2V1NfSmcxQ0ROZ09lSGw2S3laNlhTZWtFLXhFRTlUMm96eUlxUzdrdjFjRXdjSXFXbg?oc=5": "2026-12-24T17:29:41.650629+00:00",
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTUpqX05ZVmFkZ3YyUE5BbWRhbkxPMVRJaHFxVW1hbEt0Zk1lbTk4ZGMxeUlac2IteFo4SlZHei12S2dZREw5SVpBTDVPQ3JnXzVRWWYwTmVpZ0g1d3dSdWhsaTEtWkp1YThacWJldXFfaGVGSnh5QjNCbUtIVmozTnZ1UGZPXzJIY3ROSm85QnVuM01CdGZBcmxYc2RSU1VWeUYwRE9ISklFYW56TF9Ra29nejhRamM?oc=5": "2026-12-24T22:07:47.273529+00:00",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGNJMlBlWDZwYjZlOWpNZTc3TFpMY3Fzbi1YS0dvbmZwWVBqWWZqUmExVmZJQzVkR05QMGRncGRtTXh5dHNFV2lhQnpnaGkyWWlmNXZsT3VFV0N1MDRvYkNaRU9rUXpvOHhSOFVSekF3SUZGcG0xVE55cGo1TjBIVnFtUUxEcmczbGFTOXFkNHVvUHFQS2RRVHBoaW5NQzR4RTBuREcyWkl1VFN3OHNrXzlVVUQxMDJWbVZZ?oc=5": "2026-12-22T23:57:16.692185+00:00",
-  "https://www.fxempire.com/forecasts/article/gold-news-oil-driven-inflation-fears-keep-spot-gold-under-pressure-ahead-of-pce-1654393": "2026-12-22T19:37:54.867068+00:00",
   "https://www.fxempire.com/forecasts/article/gold-price-forecast-gold-struggles-as-dow-jones-nears-50000-1654580": "2026-12-23T11:51:21.080400+00:00",
   "https://www.fxempire.com/forecasts/article/precious-metals-forecast-2027-platinum-palladium-and-copper-outlook-1655221": "2026-12-25T16:45:30.286377+00:00",
   "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887": "2026-12-23T04:44:20.073353+00:00",
@@ -78,22 +76,6 @@
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "driven",
-    "fears",
-    "gold",
-    "inflation",
-    "keep",
-    "news",
-    "oil",
-    "pce",
-    "pressure",
-    "spot",
-    "under"
-   ],
-   "ts": "2026-12-22T19:37:54.867068+00:00"
-  },
   {
    "tok": [
     "boj",
