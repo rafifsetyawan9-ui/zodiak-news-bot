@@ -3,7 +3,8 @@
   "2026-12-22": 6,
   "2026-12-23": 9,
   "2026-12-24": 5,
-  "2026-12-25": 6
+  "2026-12-25": 6,
+  "2026-12-28": 1
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -50,28 +51,12 @@
   "https://www.investing.com/news/forex-news/sterling-today-pound-slips-ahead-of-boe-decision-as-dollar-slide-pauses-5003115": 1
  },
  "links": {
+  "https://investinglive.com/central-banks/boj-summary-of-opinions-preview-7-2-vote-puts-the-pace-of-2027-rate-hikes-in-focus/": "2026-12-27T23:46:39.338800+00:00",
   "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/": "2026-12-25T02:30:21.267571+00:00",
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTUpqX05ZVmFkZ3YyUE5BbWRhbkxPMVRJaHFxVW1hbEt0Zk1lbTk4ZGMxeUlac2IteFo4SlZHei12S2dZREw5SVpBTDVPQ3JnXzVRWWYwTmVpZ0g1d3dSdWhsaTEtWkp1YThacWJldXFfaGVGSnh5QjNCbUtIVmozTnZ1UGZPXzJIY3ROSm85QnVuM01CdGZBcmxYc2RSU1VWeUYwRE9ISklFYW56TF9Ra29nejhRamM?oc=5": "2026-12-24T22:07:47.273529+00:00",
   "https://www.fxempire.com/forecasts/article/precious-metals-forecast-2027-platinum-palladium-and-copper-outlook-1655221": "2026-12-25T16:45:30.286377+00:00"
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "claims",
-    "direction",
-    "fed",
-    "gold",
-    "holiday",
-    "jobless",
-    "kitco",
-    "looks",
-    "minutes",
-    "shortened",
-    "week"
-   ],
-   "ts": "2026-12-24T22:07:47.273529+00:00"
-  },
   {
    "tok": [
     "but",
@@ -99,6 +84,22 @@
     "precious"
    ],
    "ts": "2026-12-25T16:45:30.286377+00:00"
+  },
+  {
+   "tok": [
+    "2027",
+    "boj",
+    "focus",
+    "hikes",
+    "opinions",
+    "pace",
+    "preview",
+    "puts",
+    "rate",
+    "summary",
+    "vote"
+   ],
+   "ts": "2026-12-27T23:46:39.338800+00:00"
   }
  ]
 }
