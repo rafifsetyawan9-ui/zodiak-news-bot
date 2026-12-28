@@ -4,7 +4,7 @@
   "2026-12-23": 9,
   "2026-12-24": 5,
   "2026-12-25": 6,
-  "2026-12-28": 1
+  "2026-12-28": 2
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -52,26 +52,13 @@
  },
  "links": {
   "https://investinglive.com/central-banks/boj-summary-of-opinions-preview-7-2-vote-puts-the-pace-of-2027-rate-hikes-in-focus/": "2026-12-27T23:46:39.338800+00:00",
-  "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/": "2026-12-25T02:30:21.267571+00:00",
-  "https://www.fxempire.com/forecasts/article/precious-metals-forecast-2027-platinum-palladium-and-copper-outlook-1655221": "2026-12-25T16:45:30.286377+00:00"
+  "https://www.fxempire.com/forecasts/article/precious-metals-forecast-2027-platinum-palladium-and-copper-outlook-1655221": "2026-12-25T16:45:30.286377+00:00",
+  "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231": "2026-12-28T03:59:38.646922+00:00",
+  "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237": "2026-12-28T03:59:38.646922+00:00",
+  "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233": "2026-12-28T03:59:38.646922+00:00"
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "but",
-    "core",
-    "december",
-    "falls",
-    "forecast",
-    "inflation",
-    "just",
-    "short",
-    "tokyo",
-    "tops"
-   ],
-   "ts": "2026-12-25T02:30:21.267571+00:00"
-  },
   {
    "tok": [
     "2027",
@@ -100,6 +87,21 @@
     "vote"
    ],
    "ts": "2026-12-27T23:46:39.338800+00:00"
+  },
+  {
+   "tok": [
+    "bets",
+    "dollar",
+    "fed",
+    "firm",
+    "gold",
+    "hike",
+    "prices",
+    "rate",
+    "slip",
+    "weigh"
+   ],
+   "ts": "2026-12-28T03:59:38.646922+00:00"
   }
  ]
 }
