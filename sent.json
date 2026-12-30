@@ -4,7 +4,7 @@
   "2026-12-25": 6,
   "2026-12-28": 2,
   "2026-12-29": 1,
-  "2026-12-30": 2
+  "2026-12-30": 4
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -57,7 +57,9 @@
   "https://investinglive.com/central-banks/boj-summary-of-opinions-preview-7-2-vote-puts-the-pace-of-2027-rate-hikes-in-focus/": "2026-12-27T23:46:39.338800+00:00",
   "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqalFQMEJZcTRGQUUtck45dzl5MEtzYmFhZURNVVU1NnFwcXZuNG9MQnhoenNBc28yV2RHU18wM3BuT3RpRnJPQ0FKbkNzMmlLbWxUUmduQjdPUFpGSkt3?oc=5": "2026-12-28T23:07:34.614827+00:00",
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSWRHZ3RZdHFZMUhwODRKS05WY0JIc1pIVlZUOHFYX2pWYWVGekhWd0NzOEhHNGpVNHF1OTBVZkdwc0h2RV9NT2Rfa2NQdlAtM2sySFNDejB5V3UxMGlCS3F2U0FLZ3BmQ20tZGdXLWh6N0tqLVc3VGdxeUdSZFV0RXRqTXFfSlNUOElJYWhVTnpodGVrcjZmcXZHdW9TX05kODF1NlBsNzhzcUNCRkY2OHJmQmY?oc=5": "2026-12-28T23:07:34.614827+00:00",
+  "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-etfs-drew-40bn-can-gold-hold-3503-1656275": "2026-12-30T08:41:05.824979+00:00",
   "https://www.fxempire.com/forecasts/article/silver-xag-forecast-bearish-outlook-holds-as-treasury-yields-rise-1656154": "2026-12-29T20:45:26.685388+00:00",
+  "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-presses-106-84-before-fed-minutes-eur-usd-gbp-usd-slide-1656282": "2026-12-30T08:41:05.824979+00:00",
   "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998": "2026-12-30T01:44:18.470286+00:00",
   "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231": "2026-12-28T03:59:38.646922+00:00",
   "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234": "2026-12-28T12:52:48.767630+00:00",
@@ -145,6 +147,42 @@
     "rate"
    ],
    "ts": "2026-12-30T01:44:18.470286+00:00"
+  },
+  {
+   "tok": [
+    "40bn",
+    "503",
+    "can",
+    "drew",
+    "etfs",
+    "forecast",
+    "gold",
+    "hold",
+    "price",
+    "silver",
+    "xauusd"
+   ],
+   "ts": "2026-12-30T08:41:05.824979+00:00"
+  },
+  {
+   "tok": [
+    "106",
+    "84",
+    "before",
+    "dollar",
+    "dxy",
+    "eur",
+    "fed",
+    "forecast",
+    "gbp",
+    "minutes",
+    "presses",
+    "price",
+    "slide",
+    "us",
+    "usd"
+   ],
+   "ts": "2026-12-30T08:41:05.824979+00:00"
   }
  ]
 }
