@@ -1,13 +1,14 @@
 {
  "daily": {
-  "2026-12-24": 5,
   "2026-12-25": 6,
   "2026-12-28": 2,
   "2026-12-29": 1,
-  "2026-12-30": 7
+  "2026-12-30": 7,
+  "2026-12-31": 2
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
+  "https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes/": 1,
   "https://investinglive.com/central-banks/japan-core-inflation-hits-one-year-high-but-the-boj-s-underlying-gauge-hasn-t-moved/": 1,
   "https://investinglive.com/central-banks/rate-hikes-hit-australian-households-harder-than-global-peers-goldman-sachs-estimates/": 1,
   "https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/": 1,
@@ -55,8 +56,10 @@
  },
  "links": {
   "https://investinglive.com/central-banks/boj-summary-of-opinions-preview-7-2-vote-puts-the-pace-of-2027-rate-hikes-in-focus/": "2026-12-27T23:46:39.338800+00:00",
+  "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/": "2026-12-30T22:28:23.928311+00:00",
   "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqalFQMEJZcTRGQUUtck45dzl5MEtzYmFhZURNVVU1NnFwcXZuNG9MQnhoenNBc28yV2RHU18wM3BuT3RpRnJPQ0FKbkNzMmlLbWxUUmduQjdPUFpGSkt3?oc=5": "2026-12-28T23:07:34.614827+00:00",
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSWRHZ3RZdHFZMUhwODRKS05WY0JIc1pIVlZUOHFYX2pWYWVGekhWd0NzOEhHNGpVNHF1OTBVZkdwc0h2RV9NT2Rfa2NQdlAtM2sySFNDejB5V3UxMGlCS3F2U0FLZ3BmQ20tZGdXLWh6N0tqLVc3VGdxeUdSZFV0RXRqTXFfSlNUOElJYWhVTnpodGVrcjZmcXZHdW9TX05kODF1NlBsNzhzcUNCRkY2OHJmQmY?oc=5": "2026-12-28T23:07:34.614827+00:00",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSC1XNFFvZ29FZE15a3FsUWpQeTI0VTBGTDZuaXRjUWpEOEx4NTV2S0QteXpNMGt3UzlGUmE2T1Blcms5ZWhGSjVrdzJWS25FbU5mY0dxMWR0REZlRF9TWmlrQ3BIaEJrN080U0Q5c2VVZTJ4UkpGQkFYZFlsRmRucmlZd1N5T3BYYVNrNkJYeG1wMEp0OEhLcmNudmZ3YThhc09OYmN5WUhCUUE2VTREbmJTZjFod24xTFE?oc=5": "2026-12-30T22:28:23.928311+00:00",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3JleExURVF6cG9GTmJvQ3Rxd3JBTHhCQWZ4TGhqRUhHX254MmNTVV9QY0J0T2ptOHJadXVfVFBZRkF5M3l6bC1rWjNBLVZnalM0QWZmQWNtamJuWmhaQ2pPOWZNaW9qWW9uLU5paC0wSGlwN1JicEVtWUdQd0JvelRUSmJScGN0Y1dlSmNlc3BaWHk3U003aUF4V2ZZVVpqQTN3enZMLVBZX2l4eHJ2dy15OUdwUUJ2VklV?oc=5": "2026-12-30T16:31:23.066090+00:00",
   "https://www.fxempire.com/forecasts/article/gold-price-resumes-selloff-as-strong-dollar-caps-demand-1656443": "2026-12-30T16:31:23.066090+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-etfs-drew-40bn-can-gold-hold-3503-1656275": "2026-12-30T08:41:05.824979+00:00",
@@ -235,6 +238,47 @@
     "week"
    ],
    "ts": "2026-12-30T16:31:23.066090+00:00"
+  },
+  {
+   "tok": [
+    "crude",
+    "extend",
+    "fed",
+    "gold",
+    "hawkish",
+    "kitco",
+    "losses",
+    "minutes",
+    "oil",
+    "pm",
+    "report",
+    "silver",
+    "sink",
+    "street",
+    "tumbles",
+    "wall"
+   ],
+   "ts": "2026-12-30T22:28:23.928311+00:00"
+  },
+  {
+   "tok": [
+    "30",
+    "add",
+    "americas",
+    "dec",
+    "fed",
+    "fx",
+    "hawkish",
+    "investinglive",
+    "it",
+    "market",
+    "minutes",
+    "news",
+    "stock",
+    "woes",
+    "wrap"
+   ],
+   "ts": "2026-12-30T22:28:23.928311+00:00"
   }
  ]
 }
