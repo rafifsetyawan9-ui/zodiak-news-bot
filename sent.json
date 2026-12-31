@@ -1,10 +1,10 @@
 {
  "daily": {
-  "2026-12-25": 6,
   "2026-12-28": 2,
   "2026-12-29": 1,
   "2026-12-30": 7,
-  "2026-12-31": 6
+  "2026-12-31": 6,
+  "2027-01-01": 1
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -62,6 +62,7 @@
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSWRHZ3RZdHFZMUhwODRKS05WY0JIc1pIVlZUOHFYX2pWYWVGekhWd0NzOEhHNGpVNHF1OTBVZkdwc0h2RV9NT2Rfa2NQdlAtM2sySFNDejB5V3UxMGlCS3F2U0FLZ3BmQ20tZGdXLWh6N0tqLVc3VGdxeUdSZFV0RXRqTXFfSlNUOElJYWhVTnpodGVrcjZmcXZHdW9TX05kODF1NlBsNzhzcUNCRkY2OHJmQmY?oc=5": "2026-12-28T23:07:34.614827+00:00",
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSC1XNFFvZ29FZE15a3FsUWpQeTI0VTBGTDZuaXRjUWpEOEx4NTV2S0QteXpNMGt3UzlGUmE2T1Blcms5ZWhGSjVrdzJWS25FbU5mY0dxMWR0REZlRF9TWmlrQ3BIaEJrN080U0Q5c2VVZTJ4UkpGQkFYZFlsRmRucmlZd1N5T3BYYVNrNkJYeG1wMEp0OEhLcmNudmZ3YThhc09OYmN5WUhCUUE2VTREbmJTZjFod24xTFE?oc=5": "2026-12-30T22:28:23.928311+00:00",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3JleExURVF6cG9GTmJvQ3Rxd3JBTHhCQWZ4TGhqRUhHX254MmNTVV9QY0J0T2ptOHJadXVfVFBZRkF5M3l6bC1rWjNBLVZnalM0QWZmQWNtamJuWmhaQ2pPOWZNaW9qWW9uLU5paC0wSGlwN1JicEVtWUdQd0JvelRUSmJScGN0Y1dlSmNlc3BaWHk3U003aUF4V2ZZVVpqQTN3enZMLVBZX2l4eHJ2dy15OUdwUUJ2VklV?oc=5": "2026-12-30T16:31:23.066090+00:00",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQjE3bXJ5R1hudE5sRll3cGMxNjBMOXRKZnJjWXM4anIwVzV4QWhua1oyRGZfVkQ1eGszcTVjUW1kcGFEZUloRU8teTRudWRkaHJMaFZEc2ZOejh3NVE0ai1YN1pnenJ3QldvZGVIOHIxX0JsS1c0ZDVXWWg1S1FyYnhTNXlFT0tGa2M2cjdKSDFyUnFpcGZ1cFF0WFJaSnpGUlFXZmpxWUhlZ1lJUTRWb3JIUmU2NEtpdVhSTHFB?oc=5": "2026-12-31T17:52:02.017088+00:00",
   "https://www.fxempire.com/forecasts/article/copper-price-forecast-trumps-tariff-sparks-a-rally-above-6-30-1656743": "2026-12-31T10:00:39.718710+00:00",
   "https://www.fxempire.com/forecasts/article/gold-price-resumes-selloff-as-strong-dollar-caps-demand-1656443": "2026-12-30T16:31:23.066090+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-etfs-drew-40bn-can-gold-hold-3503-1656275": "2026-12-30T08:41:05.824979+00:00",
@@ -70,7 +71,7 @@
   "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-usd-jpy-eur-usd-usd-cad-and-gbp-chf-1656604": "2026-12-30T16:31:23.066090+00:00",
   "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418": "2026-12-31T02:55:33.795536+00:00",
   "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998": "2026-12-30T01:44:18.470286+00:00",
-  "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234": "2026-12-28T12:52:48.767630+00:00",
+  "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417": "2026-12-31T17:52:02.017088+00:00",
   "https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181": "2026-12-30T16:31:23.066090+00:00"
  },
  "reminders": {},
@@ -310,6 +311,27 @@
     "trump"
    ],
    "ts": "2026-12-31T10:00:39.718710+00:00"
+  },
+  {
+   "tok": [
+    "2027",
+    "500",
+    "56",
+    "cools",
+    "fed",
+    "gold",
+    "inflation",
+    "kitco",
+    "morgan",
+    "oz",
+    "pauses",
+    "price",
+    "reach",
+    "rise",
+    "silver",
+    "will"
+   ],
+   "ts": "2026-12-31T17:52:02.017088+00:00"
   }
  ]
 }
