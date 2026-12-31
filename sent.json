@@ -4,7 +4,7 @@
   "2026-12-29": 1,
   "2026-12-30": 7,
   "2026-12-31": 6,
-  "2027-01-01": 1
+  "2027-01-01": 3
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -50,6 +50,7 @@
   "https://www.investing.com/news/commodities-news/gold-prices-hold-losses-as-rising-oil-prices-fuel-inflation-fed-rate-hike-concern-5099265": 1,
   "https://www.investing.com/news/commodities-news/oil-falls-for-a-fourth-day-on-expectations-for-lower-risk-of-iran-war-escalation-5002042": 1,
   "https://www.investing.com/news/commodities-news/oil-prices-fall-amid-equity-selloff-though-iran-war-attacks-limit-losses-5044242": 1,
+  "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458": 1,
   "https://www.investing.com/news/forex-news/global-bond-rally-eases-as-sticky-pce-locks-in-december-fed-hike-5052104": 1,
   "https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836": 1,
   "https://www.investing.com/news/forex-news/sterling-today-pound-slips-ahead-of-boe-decision-as-dollar-slide-pauses-5003115": 1
@@ -62,9 +63,11 @@
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSWRHZ3RZdHFZMUhwODRKS05WY0JIc1pIVlZUOHFYX2pWYWVGekhWd0NzOEhHNGpVNHF1OTBVZkdwc0h2RV9NT2Rfa2NQdlAtM2sySFNDejB5V3UxMGlCS3F2U0FLZ3BmQ20tZGdXLWh6N0tqLVc3VGdxeUdSZFV0RXRqTXFfSlNUOElJYWhVTnpodGVrcjZmcXZHdW9TX05kODF1NlBsNzhzcUNCRkY2OHJmQmY?oc=5": "2026-12-28T23:07:34.614827+00:00",
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSC1XNFFvZ29FZE15a3FsUWpQeTI0VTBGTDZuaXRjUWpEOEx4NTV2S0QteXpNMGt3UzlGUmE2T1Blcms5ZWhGSjVrdzJWS25FbU5mY0dxMWR0REZlRF9TWmlrQ3BIaEJrN080U0Q5c2VVZTJ4UkpGQkFYZFlsRmRucmlZd1N5T3BYYVNrNkJYeG1wMEp0OEhLcmNudmZ3YThhc09OYmN5WUhCUUE2VTREbmJTZjFod24xTFE?oc=5": "2026-12-30T22:28:23.928311+00:00",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3JleExURVF6cG9GTmJvQ3Rxd3JBTHhCQWZ4TGhqRUhHX254MmNTVV9QY0J0T2ptOHJadXVfVFBZRkF5M3l6bC1rWjNBLVZnalM0QWZmQWNtamJuWmhaQ2pPOWZNaW9qWW9uLU5paC0wSGlwN1JicEVtWUdQd0JvelRUSmJScGN0Y1dlSmNlc3BaWHk3U003aUF4V2ZZVVpqQTN3enZMLVBZX2l4eHJ2dy15OUdwUUJ2VklV?oc=5": "2026-12-30T16:31:23.066090+00:00",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQjlEV3hSNGYzQW5uSzlJMnpzaEw1Njd6YzA5c1hKZ0FGcEtjaFZteGh6S1MzaFJGa0ZrNWwxblJNU1cxbkxGS1R5MGJSSFp0VDNIdXNhejByRVR2WnhGb0R4NXRjSkxrbVFobE1PNFFUZWRlRzZMcUIxcE4yeDNMb2Nfbll5RG5lYWROWlVFWTZwQTRvSnU3blRPS0VOLURSTXNxQnc3dkczck1LTnRuN3lTZnljQWhwaHZpVA?oc=5": "2026-12-31T22:58:46.381309+00:00",
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQjE3bXJ5R1hudE5sRll3cGMxNjBMOXRKZnJjWXM4anIwVzV4QWhua1oyRGZfVkQ1eGszcTVjUW1kcGFEZUloRU8teTRudWRkaHJMaFZEc2ZOejh3NVE0ai1YN1pnenJ3QldvZGVIOHIxX0JsS1c0ZDVXWWg1S1FyYnhTNXlFT0tGa2M2cjdKSDFyUnFpcGZ1cFF0WFJaSnpGUlFXZmpxWUhlZ1lJUTRWb3JIUmU2NEtpdVhSTHFB?oc=5": "2026-12-31T17:52:02.017088+00:00",
   "https://www.fxempire.com/forecasts/article/copper-price-forecast-trumps-tariff-sparks-a-rally-above-6-30-1656743": "2026-12-31T10:00:39.718710+00:00",
   "https://www.fxempire.com/forecasts/article/gold-price-resumes-selloff-as-strong-dollar-caps-demand-1656443": "2026-12-30T16:31:23.066090+00:00",
+  "https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-support-holds-as-bearish-trend-persists-1657213": "2026-12-31T22:58:46.381309+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-etfs-drew-40bn-can-gold-hold-3503-1656275": "2026-12-30T08:41:05.824979+00:00",
   "https://www.fxempire.com/forecasts/article/silver-xag-forecast-bearish-outlook-holds-as-treasury-yields-rise-1656154": "2026-12-29T20:45:26.685388+00:00",
   "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-presses-106-84-before-fed-minutes-eur-usd-gbp-usd-slide-1656282": "2026-12-30T08:41:05.824979+00:00",
@@ -332,6 +335,40 @@
     "will"
    ],
    "ts": "2026-12-31T17:52:02.017088+00:00"
+  },
+  {
+   "tok": [
+    "2027",
+    "auag",
+    "blinks",
+    "could",
+    "eric",
+    "fed",
+    "funds",
+    "gold",
+    "highs",
+    "kitco",
+    "once",
+    "record",
+    "return",
+    "strand"
+   ],
+   "ts": "2026-12-31T22:58:46.381309+00:00"
+  },
+  {
+   "tok": [
+    "bearish",
+    "forecast",
+    "gold",
+    "holds",
+    "persists",
+    "price",
+    "support",
+    "trend",
+    "usd",
+    "xau"
+   ],
+   "ts": "2026-12-31T22:58:46.381309+00:00"
   }
  ]
 }
