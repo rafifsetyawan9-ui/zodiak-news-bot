@@ -4,7 +4,7 @@
   "2026-12-29": 1,
   "2026-12-30": 7,
   "2026-12-31": 6,
-  "2027-01-01": 3
+  "2027-01-01": 4
  },
  "fails": {
   "https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": 1,
@@ -64,6 +64,7 @@
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQjlEV3hSNGYzQW5uSzlJMnpzaEw1Njd6YzA5c1hKZ0FGcEtjaFZteGh6S1MzaFJGa0ZrNWwxblJNU1cxbkxGS1R5MGJSSFp0VDNIdXNhejByRVR2WnhGb0R4NXRjSkxrbVFobE1PNFFUZWRlRzZMcUIxcE4yeDNMb2Nfbll5RG5lYWROWlVFWTZwQTRvSnU3blRPS0VOLURSTXNxQnc3dkczck1LTnRuN3lTZnljQWhwaHZpVA?oc=5": "2026-12-31T22:58:46.381309+00:00",
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQjE3bXJ5R1hudE5sRll3cGMxNjBMOXRKZnJjWXM4anIwVzV4QWhua1oyRGZfVkQ1eGszcTVjUW1kcGFEZUloRU8teTRudWRkaHJMaFZEc2ZOejh3NVE0ai1YN1pnenJ3QldvZGVIOHIxX0JsS1c0ZDVXWWg1S1FyYnhTNXlFT0tGa2M2cjdKSDFyUnFpcGZ1cFF0WFJaSnpGUlFXZmpxWUhlZ1lJUTRWb3JIUmU2NEtpdVhSTHFB?oc=5": "2026-12-31T17:52:02.017088+00:00",
   "https://www.fxempire.com/forecasts/article/copper-price-forecast-trumps-tariff-sparks-a-rally-above-6-30-1656743": "2026-12-31T10:00:39.718710+00:00",
+  "https://www.fxempire.com/forecasts/article/forex-forecast-2027-dxy-eyes-110-15-as-eur-usd-breaks-trendline-usd-jpy-tests-164-12-1657272": "2027-01-01T11:50:22.509700+00:00",
   "https://www.fxempire.com/forecasts/article/gold-price-resumes-selloff-as-strong-dollar-caps-demand-1656443": "2026-12-30T16:31:23.066090+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-support-holds-as-bearish-trend-persists-1657213": "2026-12-31T22:58:46.381309+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-etfs-drew-40bn-can-gold-hold-3503-1656275": "2026-12-30T08:41:05.824979+00:00",
@@ -347,6 +348,26 @@
     "xau"
    ],
    "ts": "2026-12-31T22:58:46.381309+00:00"
+  },
+  {
+   "tok": [
+    "110",
+    "12",
+    "15",
+    "164",
+    "2027",
+    "breaks",
+    "dxy",
+    "eur",
+    "eyes",
+    "forecast",
+    "forex",
+    "jpy",
+    "tests",
+    "trendline",
+    "usd"
+   ],
+   "ts": "2027-01-01T11:50:22.509700+00:00"
   }
  ]
 }
