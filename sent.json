@@ -68,7 +68,6 @@
   "https://www.fxempire.com/forecasts/article/gold-price-resumes-selloff-as-strong-dollar-caps-demand-1656443": "2026-12-30T16:31:23.066090+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-support-holds-as-bearish-trend-persists-1657213": "2026-12-31T22:58:46.381309+00:00",
   "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-etfs-drew-40bn-can-gold-hold-3503-1656275": "2026-12-30T08:41:05.824979+00:00",
-  "https://www.fxempire.com/forecasts/article/silver-xag-forecast-bearish-outlook-holds-as-treasury-yields-rise-1656154": "2026-12-29T20:45:26.685388+00:00",
   "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-presses-106-84-before-fed-minutes-eur-usd-gbp-usd-slide-1656282": "2026-12-30T08:41:05.824979+00:00",
   "https://www.fxempire.com/forecasts/article/what-i-am-watching-today-usd-jpy-eur-usd-usd-cad-and-gbp-chf-1656604": "2026-12-30T16:31:23.066090+00:00",
   "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418": "2026-12-31T02:55:33.795536+00:00",
@@ -78,20 +77,6 @@
  },
  "reminders": {},
  "titles": [
-  {
-   "tok": [
-    "bearish",
-    "forecast",
-    "holds",
-    "outlook",
-    "rise",
-    "silver",
-    "treasury",
-    "xag",
-    "yields"
-   ],
-   "ts": "2026-12-29T20:45:26.685388+00:00"
-  },
   {
    "tok": [
     "await",
